@@ -1,0 +1,38 @@
+{
+  "internalName": "lev.919_rip",
+  "maxStackSize": 60,
+  "bulletDamageFactor": 28.39,
+  "bulletAccuracyFactor": 1.15,
+  "displayName": "9x19 RIP",
+  "renderBulletModel": true,
+  "isDynamicBullet": false,
+  "sameTextureAsGun": false,
+  "trailTex": "lev.trail1.png",
+  "trailModel": "lev.trail1.obj",
+  "trailGlow": true,
+  "shellModelFileName": "lev.919_shell.obj",
+  "bulletProperties": {
+    "All": {
+      "knockLevel": 0.50,
+      "knockVerticalLevel": 0.20,
+      "potionEffects": [
+        {
+          "potionEffect": "wither",
+          "duration": 5,
+          "level": 0
+        },
+        {
+          "potionEffect": "slowness",
+          "duration": 80,
+          "level": 2
+        },
+        {
+          "potionEffect": "immalleable",
+          "duration": 100,
+          "level": 0
+        }
+      ],
+      "fireLevel": 5
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "internalName": "lev.12755_a",
+  "maxStackSize": 60,
+  "bulletDamageFactor": 20.8505,
+  "displayName": "12.7x55 PS12A",
+  "bulletAccuracyFactor": 0.8,
+  "renderBulletModel": true,
+  "isDynamicBullet": false,
+  "sameTextureAsGun": false,
+  "trailTex": "lev.trail1.png",
+  "trailModel": "lev.trail1.obj",
+  "trailGlow": true,
+  "shellModelFileName": "lev.12755_shell.obj",
+  "bulletProperties": {
+    "All": {
+      "knockLevel": 0.40,
+      "knockVerticalLevel": 0.16,
+      "potionEffects": [
+        {
+          "potionEffect": "wither",
+          "duration": 5,
+          "level": 0
+        },
+        {
+          "potionEffect": "slowness",
+          "duration": 80,
+          "level": 1
+        },
+        {
+          "potionEffect": "immalleable",
+          "duration": 100,
+          "level": 0
+        }
+      ]
+    }
+  }
+}

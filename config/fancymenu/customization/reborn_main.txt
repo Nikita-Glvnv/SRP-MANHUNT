@@ -1,0 +1,256 @@
+type = menu
+
+customization-meta {
+  identifier = net.minecraft.client.gui.GuiMainMenu
+  randomgroup = 1
+  renderorder = background
+  randommode = false
+  randomonlyfirsttime = false
+  minimumfmversion = 2.14.9
+  [loading_requirement:fancymenu_loading_requirement_is_world_loaded][requirement_mode:if_not][req_id:reborn_before_world] = 
+}
+
+customization {
+  action = setbackgroundpanorama
+  name = reborn_infected
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = false
+}
+
+customization {
+  action = addtexture
+  path = fancymenu_assets/reborn_v6/panorama_grade.png
+  orientation = top-left
+  x = 0
+  y = 0
+  width = 1
+  height = 1
+  advanced_posx = {"placeholder":"calc","values":{"expression":"0","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"0","decimal":"false"}}
+  advanced_width = {"placeholder":"calc","values":{"expression":"%guiwidth%","decimal":"false"}}
+  advanced_height = {"placeholder":"calc","values":{"expression":"%guiheight%","decimal":"false"}}
+}
+
+customization {
+  action = addtexture
+  path = fancymenu_assets/reborn_v4/logo.png
+  orientation = top-left
+  x = 0
+  y = 0
+  width = 1
+  height = 1
+  advanced_posx = {"placeholder":"calc","values":{"expression":"%guiwidth%*.32-(((%guiwidth%*.56)+(%guiheight%*1.55)-abs((%guiwidth%*.56)-(%guiheight%*1.55)))/2)/2","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"%guiheight%*.48-(((%guiwidth%*.56)+(%guiheight%*1.55)-abs((%guiwidth%*.56)-(%guiheight%*1.55)))/2)/2.5006305170239598/2","decimal":"false"}}
+  advanced_width = {"placeholder":"calc","values":{"expression":"((%guiwidth%*.56)+(%guiheight%*1.55)-abs((%guiwidth%*.56)-(%guiheight%*1.55)))/2","decimal":"false"}}
+  advanced_height = {"placeholder":"calc","values":{"expression":"(((%guiwidth%*.56)+(%guiheight%*1.55)-abs((%guiwidth%*.56)-(%guiheight%*1.55)))/2)/2.5006305170239598","decimal":"false"}}
+  delayappearance = true
+  delayappearanceeverytime = false
+  delayappearanceseconds = 0.05
+  fadein = true
+  fadeinspeed = 2.5
+}
+
+customization {
+  action = movebutton
+  identifier = %id=button_compatibility_id:mc_titlescreen_singleplayer_button%
+  orientation = top-left
+  x = 0
+  y = 0
+  advanced_posx = {"placeholder":"calc","values":{"expression":"%guiwidth%*.685","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"((%guiheight%-(5*(((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2)+40))/2)+0*((((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2)+10)","decimal":"false"}}
+}
+
+customization {
+  action = resizebutton
+  identifier = %id=button_compatibility_id:mc_titlescreen_singleplayer_button%
+  width = 180
+  height = 30
+  advanced_width = {"placeholder":"calc","values":{"expression":"%guiwidth%*.28","decimal":"false"}}
+  advanced_height = {"placeholder":"calc","values":{"expression":"((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2","decimal":"false"}}
+}
+
+customization {
+  action = setbuttonlabel
+  identifier = %id=button_compatibility_id:mc_titlescreen_singleplayer_button%
+  value =  
+}
+
+customization {
+  action = movebutton
+  identifier = %id=button_compatibility_id:mc_titlescreen_multiplayer_button%
+  orientation = top-left
+  x = 0
+  y = 0
+  advanced_posx = {"placeholder":"calc","values":{"expression":"%guiwidth%*.685","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"((%guiheight%-(5*(((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2)+40))/2)+1*((((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2)+10)","decimal":"false"}}
+}
+
+customization {
+  action = resizebutton
+  identifier = %id=button_compatibility_id:mc_titlescreen_multiplayer_button%
+  width = 180
+  height = 30
+  advanced_width = {"placeholder":"calc","values":{"expression":"%guiwidth%*.28","decimal":"false"}}
+  advanced_height = {"placeholder":"calc","values":{"expression":"((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2","decimal":"false"}}
+}
+
+customization {
+  action = setbuttonlabel
+  identifier = %id=button_compatibility_id:mc_titlescreen_multiplayer_button%
+  value =  
+}
+
+customization {
+  action = movebutton
+  identifier = %id=button_compatibility_id:mc_titlescreen_options_button%
+  orientation = top-left
+  x = 0
+  y = 0
+  advanced_posx = {"placeholder":"calc","values":{"expression":"%guiwidth%*.685","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"((%guiheight%-(5*(((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2)+40))/2)+2*((((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2)+10)","decimal":"false"}}
+}
+
+customization {
+  action = resizebutton
+  identifier = %id=button_compatibility_id:mc_titlescreen_options_button%
+  width = 180
+  height = 30
+  advanced_width = {"placeholder":"calc","values":{"expression":"%guiwidth%*.28","decimal":"false"}}
+  advanced_height = {"placeholder":"calc","values":{"expression":"((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2","decimal":"false"}}
+}
+
+customization {
+  action = setbuttonlabel
+  identifier = %id=button_compatibility_id:mc_titlescreen_options_button%
+  value =  
+}
+
+customization {
+  action = movebutton
+  identifier = %id=button_compatibility_id:forge_titlescreen_mods_button%
+  orientation = top-left
+  x = 0
+  y = 0
+  advanced_posx = {"placeholder":"calc","values":{"expression":"%guiwidth%*.685","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"((%guiheight%-(5*(((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2)+40))/2)+3*((((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2)+10)","decimal":"false"}}
+}
+
+customization {
+  action = resizebutton
+  identifier = %id=button_compatibility_id:forge_titlescreen_mods_button%
+  width = 180
+  height = 30
+  advanced_width = {"placeholder":"calc","values":{"expression":"%guiwidth%*.28","decimal":"false"}}
+  advanced_height = {"placeholder":"calc","values":{"expression":"((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2","decimal":"false"}}
+}
+
+customization {
+  action = setbuttonlabel
+  identifier = %id=button_compatibility_id:forge_titlescreen_mods_button%
+  value =  
+}
+
+customization {
+  action = movebutton
+  identifier = %id=button_compatibility_id:mc_titlescreen_quit_button%
+  orientation = top-left
+  x = 0
+  y = 0
+  advanced_posx = {"placeholder":"calc","values":{"expression":"%guiwidth%*.685","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"((%guiheight%-(5*(((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2)+40))/2)+4*((((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2)+10)","decimal":"false"}}
+}
+
+customization {
+  action = resizebutton
+  identifier = %id=button_compatibility_id:mc_titlescreen_quit_button%
+  width = 180
+  height = 30
+  advanced_width = {"placeholder":"calc","values":{"expression":"%guiwidth%*.28","decimal":"false"}}
+  advanced_height = {"placeholder":"calc","values":{"expression":"((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2","decimal":"false"}}
+}
+
+customization {
+  action = setbuttonlabel
+  identifier = %id=button_compatibility_id:mc_titlescreen_quit_button%
+  value =  
+}
+
+customization {
+  action = hidebutton
+  identifier = %id=button_compatibility_id:mc_titlescreen_language_button%
+}
+
+customization {
+  action = hidebutton
+  identifier = %id=button_compatibility_id:mc_titlescreen_realms_button%
+}
+
+customization {
+  action = deep_customization_element:title_screen_logo
+  actionid = reborn_hide_title_screen_logo
+  hidden = true
+  orientation = original
+  x = 0
+  y = 0
+  width = 1
+  height = 1
+}
+
+customization {
+  action = deep_customization_element:title_screen_splash
+  actionid = reborn_hide_title_screen_splash
+  hidden = true
+  orientation = original
+  x = 0
+  y = 0
+  width = 1
+  height = 1
+}
+
+customization {
+  action = deep_customization_element:title_screen_forge_top
+  actionid = reborn_hide_title_screen_forge_top
+  hidden = true
+  orientation = original
+  x = 0
+  y = 0
+  width = 1
+  height = 1
+}
+
+customization {
+  action = deep_customization_element:title_screen_branding
+  actionid = reborn_hide_title_screen_branding
+  hidden = true
+  orientation = original
+  x = 0
+  y = 0
+  width = 1
+  height = 1
+}
+
+customization {
+  action = deep_customization_element:title_screen_realms_notification
+  actionid = reborn_hide_title_screen_realms_notification
+  hidden = true
+  orientation = original
+  x = 0
+  y = 0
+  width = 1
+  height = 1
+}
+
+customization {
+  action = deep_customization_element:title_screen_forge_copyright
+  actionid = reborn_hide_title_screen_forge_copyright
+  hidden = true
+  orientation = original
+  x = 0
+  y = 0
+  width = 1
+  height = 1
+}
+

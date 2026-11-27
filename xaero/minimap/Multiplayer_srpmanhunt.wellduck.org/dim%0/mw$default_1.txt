@@ -1,0 +1,18 @@
+#
+#waypoint:name:initials:x:y:z:color:disabled:type:set:rotate_on_tp:tp_yaw:visibility_type:destination
+#
+waypoint:gui.xaero_deathpoint:D:1168:63:-807:0:false:1:gui.xaero_default:false:0:1:true
+waypoint:gui.xaero_deathpoint_old:D:1119:88:-919:0:false:2:gui.xaero_default:false:0:1:true
+waypoint:gui.xaero_deathpoint_old:D:1099:83:-916:0:false:2:gui.xaero_default:false:0:1:true
+waypoint:gui.xaero_deathpoint_old:D:30:65:130:0:false:2:gui.xaero_default:false:0:1:true
+waypoint:xt:S:897:64:-1140:12:false:0:gui.xaero_default:false:0:0:false
+waypoint:потрал на вагрантов:П:-855:64:-871:17:false:0:gui.xaero_default:false:0:0:false
+waypoint:FFF:F:-678:66:-638:15:false:0:gui.xaero_default:false:0:0:false
+waypoint:xt:S:852:62:206:7:false:0:gui.xaero_default:false:0:0:false
+waypoint:бомбить тут:Б:-1118:70:-1041:0:false:0:gui.xaero_default:false:0:0:false
+waypoint:gjhnfk:G:592:28:-1603:3:false:0:gui.xaero_default:false:0:0:false
+waypoint:Shared Location:S:-10:64:-735:5:false:0:gui.xaero_default:false:0:0:false
+waypoint:gui.xaero_deathpoint_old:D:-1125:4:-1064:0:false:2:gui.xaero_default:false:0:1:true
+waypoint:вагранты:В:-1134:71:-1040:9:false:0:gui.xaero_default:false:0:0:false
+waypoint:центр мира:Ц:0:64:0:15:false:0:gui.xaero_default:false:0:0:false
+waypoint:хата:Х:1143:93:-938:12:false:0:gui.xaero_default:false:0:0:false

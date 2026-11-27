@@ -1,0 +1,28 @@
+{
+  "internalName": "lev.vfg25",
+  "maxStackSize": 3,
+  "displayName": "40mm VFG-25",
+  "kaboomEnergy": 450,
+  "renderBulletModel": true,
+  "projectileVelocity": 5,
+  "impactDamage": 34.5,
+  "gravity": -0.05,
+  "explosionThroughWalls": true,
+  "isSmoke": false,
+  "isExplosion": true,
+  "damageWorld": false,
+  "isDynamicBullet": true,
+  "sameTextureAsGun": false,
+  "modelSkins": [
+    {
+      "internalName": "lev.vfg25",
+      "skinAsset": "lev.vfg25",
+      "displayName": "Default",
+      "textures": [
+        "basic",
+        "specular",
+        "normal"
+      ]
+    }
+  ]
+}

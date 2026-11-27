@@ -1,0 +1,45 @@
+type = menu
+
+customization-meta {
+  identifier = net.minecraft.client.gui.GuiYesNo
+  randomgroup = 1
+  renderorder = background
+  randommode = false
+  randomonlyfirsttime = false
+  minimumfmversion = 2.14.9
+  [loading_requirement:fancymenu_loading_requirement_is_world_loaded][requirement_mode:if_not][req_id:reborn_before_world] = 
+}
+
+customization {
+  action = addtexture
+  path = fancymenu_assets/reborn_v4/background.png
+  orientation = top-left
+  x = 0
+  y = 0
+  width = 1
+  height = 1
+  advanced_posx = {"placeholder":"calc","values":{"expression":"(%guiwidth%-((%guiwidth%+%guiheight%*1.7768331562167907+abs(%guiwidth%-%guiheight%*1.7768331562167907))/2))/2","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"(%guiheight%-((%guiwidth%+%guiheight%*1.7768331562167907+abs(%guiwidth%-%guiheight%*1.7768331562167907))/2)/1.7768331562167907)/2","decimal":"false"}}
+  advanced_width = {"placeholder":"calc","values":{"expression":"(%guiwidth%+%guiheight%*1.7768331562167907+abs(%guiwidth%-%guiheight%*1.7768331562167907))/2","decimal":"false"}}
+  advanced_height = {"placeholder":"calc","values":{"expression":"((%guiwidth%+%guiheight%*1.7768331562167907+abs(%guiwidth%-%guiheight%*1.7768331562167907))/2)/1.7768331562167907","decimal":"false"}}
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = false
+}
+
+customization {
+  action = addtexture
+  path = fancymenu_assets/reborn_v4/screen_shade.png
+  orientation = top-left
+  x = 0
+  y = 0
+  width = 1
+  height = 1
+  advanced_posx = {"placeholder":"calc","values":{"expression":"0","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"0","decimal":"false"}}
+  advanced_width = {"placeholder":"calc","values":{"expression":"%guiwidth%","decimal":"false"}}
+  advanced_height = {"placeholder":"calc","values":{"expression":"%guiheight%","decimal":"false"}}
+}
+

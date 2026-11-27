@@ -1,0 +1,19 @@
+{
+    "internalName": "lev.acu_ocp",
+    "defense": "0.02",
+    "durability": 50000,
+    "armorTypes": 
+    {
+        "chest": 
+        {
+            "displayName": "acu_ocp_chest"
+        }
+    },
+    "modelSkins":
+    [
+      {
+        "skinAsset": "lev.acu_ocp",
+        "displayName": "acu_ocp"
+      }
+    ]
+}

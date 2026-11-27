@@ -1,0 +1,13 @@
+{
+  "selectedVersion": "0.7.14-alpha",
+  "latestVersion": "0.7.14-alpha",
+  "targetJavaVersion": 0,
+  "javaPath": "C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.12.101-hotspot\\bin\\javaw.exe",
+  "args": "-XX:+UnlockExperimentalVMOptions ",
+  "autoSetup": false,
+  "enableRelauncher": true,
+  "fetchUpdates": true,
+  "clearCleanroomFolder": false,
+  "clearJavaProvisionFolder": false,
+  "darkMode": false
+}

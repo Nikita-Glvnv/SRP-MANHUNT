@@ -1,0 +1,32 @@
+{
+  "internalName": "lev.76239_t45m1",
+  "maxStackSize": 60,
+  "bulletDamageFactor": 9.945,
+  "bulletAccuracyFactor": 1.08,
+  "displayName": "7.62x39 T-45M1",
+  "renderBulletModel": true,
+  "isDynamicBullet": false,
+  "sameTextureAsGun": false,
+  "trailTex": "lev.trail2.png",
+  "trailModel": "lev.trail3.obj",
+  "trailGlow": true,
+  "shellModelFileName": "lev.76239_shell.obj",
+  "bulletProperties": {
+    "All": {
+      "knockLevel": 0.30,
+      "knockVerticalLevel": 0.12,
+      "potionEffects": [
+        {
+          "potionEffect": "unluck",
+          "duration": 5,
+          "level": 0
+        },
+        {
+          "potionEffect": "slowness",
+          "duration": 80,
+          "level": 1
+        }
+      ]
+    }
+  }
+}

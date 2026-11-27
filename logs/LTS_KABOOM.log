@@ -1,0 +1,132 @@
+2026-11-26 14:29:54.618 [Client thread/INFO] Mod logging initialized: C:\Users\alesh\AppData\Roaming\PrismLauncher\instances\SRPMANHUNT\minecraft\logs\LTS_KABOOM.log
+2026-11-26 14:30:36.929 [Client thread/INFO] DIRT BLOCK >> minecraft:dirt
+2026-11-26 14:33:43.303 [Client thread/INFO] Mod logging initialized: C:\Users\alesh\AppData\Roaming\PrismLauncher\instances\SRPMANHUNT\minecraft\logs\LTS_KABOOM.log
+2026-11-26 14:34:56.938 [Client thread/INFO] DIRT BLOCK >> minecraft:dirt
+2026-11-26 16:23:13.339 [Client thread/INFO] Mod logging initialized: C:\Users\alesh\AppData\Roaming\PrismLauncher\instances\SRPMANHUNT\minecraft\logs\LTS_KABOOM.log
+2026-11-26 16:24:27.216 [Client thread/INFO] DIRT BLOCK >> minecraft:dirt
+2026-11-26 19:32:00.985 [Client thread/INFO] Mod logging initialized: C:\Users\alesh\AppData\Roaming\PrismLauncher\instances\SRPMANHUNT\minecraft\logs\LTS_KABOOM.log
+2026-11-26 19:32:42.405 [Client thread/INFO] DIRT BLOCK >> minecraft:dirt
+2026-11-27 00:08:36.575 [Client thread/INFO] Mod logging initialized: C:\Users\alesh\AppData\Roaming\PrismLauncher\instances\SRPMANHUNT\minecraft\logs\LTS_KABOOM.log
+2026-11-27 00:09:09.269 [Client thread/INFO] DIRT BLOCK >> minecraft:dirt
+2026-11-27 19:53:24.752 [Client thread/INFO] Mod logging initialized: C:\Users\alesh\AppData\Roaming\PrismLauncher\instances\SRPMANHUNT\minecraft\logs\LTS_KABOOM.log
+2026-11-27 19:53:57.071 [Client thread/INFO] DIRT BLOCK >> minecraft:dirt
+2026-11-27 19:55:16.496 [Server thread/INFO] SnapshotManager created: dimension=0, queueCapacity=128, inactivityMs=30000, cleanupDelayMs=30000, trackingIntervalMs=10000
+2026-11-27 19:55:16.496 [Server thread/INFO] DimensionWorker created: dimension=0, thread=LTS_KABOOM-Dimension-0
+2026-11-27 19:55:16.496 [Server thread/INFO] DimensionWorker starting: dimension=0, thread=LTS_KABOOM-Dimension-0, tickMs=50, snapshotLimit=32, explosionLimit=64
+2026-11-27 19:55:16.497 [Server thread/INFO] SnapshotManager created: dimension=-1, queueCapacity=128, inactivityMs=30000, cleanupDelayMs=30000, trackingIntervalMs=10000
+2026-11-27 19:55:16.497 [Server thread/INFO] DimensionWorker created: dimension=-1, thread=LTS_KABOOM-Dimension--1
+2026-11-27 19:55:16.497 [Server thread/INFO] DimensionWorker starting: dimension=-1, thread=LTS_KABOOM-Dimension--1, tickMs=50, snapshotLimit=32, explosionLimit=64
+2026-11-27 19:55:16.497 [Server thread/INFO] SnapshotManager created: dimension=1, queueCapacity=128, inactivityMs=30000, cleanupDelayMs=30000, trackingIntervalMs=10000
+2026-11-27 19:55:16.497 [Server thread/INFO] DimensionWorker created: dimension=1, thread=LTS_KABOOM-Dimension-1
+2026-11-27 19:55:16.497 [Server thread/INFO] DimensionWorker starting: dimension=1, thread=LTS_KABOOM-Dimension-1, tickMs=50, snapshotLimit=32, explosionLimit=64
+2026-11-27 19:55:16.497 [LTS_KABOOM-Dimension-0/INFO] DimensionWorker loop started: dimension=0, thread=LTS_KABOOM-Dimension-0
+2026-11-27 19:55:16.497 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker state: dimension=0, state=idle
+2026-11-27 19:55:16.497 [LTS_KABOOM-Dimension--1/INFO] DimensionWorker loop started: dimension=-1, thread=LTS_KABOOM-Dimension--1
+2026-11-27 19:55:16.497 [LTS_KABOOM-Dimension--1/DEBUG] DimensionWorker state: dimension=-1, state=idle
+2026-11-27 19:55:16.497 [LTS_KABOOM-Dimension-1/INFO] DimensionWorker loop started: dimension=1, thread=LTS_KABOOM-Dimension-1
+2026-11-27 19:55:16.497 [LTS_KABOOM-Dimension-1/DEBUG] DimensionWorker state: dimension=1, state=idle
+2026-11-27 19:55:16.502 [Server thread/INFO] Server chunk listener registered: dimension=0
+2026-11-27 19:55:16.502 [Server thread/INFO] Server chunk listener registered: dimension=-1
+2026-11-27 19:55:16.502 [Server thread/INFO] Server chunk listener registered: dimension=1
+2026-11-27 19:55:16.502 [Server thread/INFO] Server snapshots initialized: worlds=3, requestsPerTick=512, initialSectionsPerTick=4
+2026-11-27 19:55:16.670 [Server thread/INFO] DimensionWorker stop requested: dimension=-1, pending=0, alive=true
+2026-11-27 19:55:16.670 [LTS_KABOOM-Dimension--1/INFO] DimensionWorker loop finished: dimension=-1, acceptedTotal=0, queuedExplosions=0
+2026-11-27 19:55:16.670 [Server thread/INFO] DimensionWorker stop returned: dimension=-1, pending=0, alive=false
+2026-11-27 19:55:16.670 [Server thread/INFO] Dimension cleanup: dimension=-1, entries=0, tickets=0
+2026-11-27 19:55:16.670 [Server thread/INFO] Server chunk listener unregistered: dimension=-1
+2026-11-27 19:55:16.671 [Server thread/INFO] Server snapshot dimension cleared: dimension=-1, trackedRemoved=0, initialRemoved=0, requestsRemoved=0
+2026-11-27 19:55:16.671 [Server thread/INFO] Server snapshot world unloaded: dimension=-1
+2026-11-27 19:55:16.674 [Server thread/INFO] DimensionWorker stop requested: dimension=1, pending=0, alive=true
+2026-11-27 19:55:16.674 [LTS_KABOOM-Dimension-1/INFO] DimensionWorker loop finished: dimension=1, acceptedTotal=0, queuedExplosions=0
+2026-11-27 19:55:16.674 [Server thread/INFO] DimensionWorker stop returned: dimension=1, pending=0, alive=false
+2026-11-27 19:55:16.674 [Server thread/INFO] Dimension cleanup: dimension=1, entries=0, tickets=0
+2026-11-27 19:55:16.674 [Server thread/INFO] Server chunk listener unregistered: dimension=1
+2026-11-27 19:55:16.674 [Server thread/INFO] Server snapshot dimension cleared: dimension=1, trackedRemoved=0, initialRemoved=0, requestsRemoved=0
+2026-11-27 19:55:16.674 [Server thread/INFO] Server snapshot world unloaded: dimension=1
+2026-11-27 19:56:16.447 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 19:56:39.319 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 19:57:16.447 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 19:58:02.221 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 19:58:16.449 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 19:59:02.346 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 19:59:16.449 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:00:02.223 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:00:16.449 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:01:02.227 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:01:16.448 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:02:02.347 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:02:16.448 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:03:02.219 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:03:16.447 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:04:02.231 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:04:16.448 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:05:02.366 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:05:16.447 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:06:02.227 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:06:16.447 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:07:02.228 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:07:16.447 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:08:02.404 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:08:16.449 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:09:02.228 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:09:16.448 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:10:02.228 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:10:16.448 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:11:02.355 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:11:16.448 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:12:02.980 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:12:16.447 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:13:02.979 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:13:16.447 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:14:03.106 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:14:16.448 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:15:04.028 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:15:16.447 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:16:04.030 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:16:16.449 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:17:04.156 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:17:16.447 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:18:04.028 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:18:16.448 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:19:04.033 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:19:16.447 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:20:04.154 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:20:16.449 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:21:04.031 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:21:16.447 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:22:04.030 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:22:16.448 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:23:04.159 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:23:16.447 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:24:04.028 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:24:16.449 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:25:04.032 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:25:16.447 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:26:04.148 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:26:16.448 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:27:04.034 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:27:16.447 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:28:04.031 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:28:16.447 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:29:04.154 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:29:16.447 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:30:04.031 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:30:16.449 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:31:04.033 [Server thread/DEBUG] Server snapshots idle: pendingRequests=0, pendingInitial=0
+2026-11-27 20:31:16.447 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:32:16.449 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:33:16.449 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:34:16.448 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:35:16.448 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:36:16.449 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:37:16.448 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:38:16.448 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:39:16.447 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:40:16.448 [LTS_KABOOM-Dimension-0/DEBUG] DimensionWorker heartbeat: dimension=0, queuedExplosions=0
+2026-11-27 20:40:56.170 [Server thread/INFO] DimensionWorker stop requested: dimension=0, pending=0, alive=true
+2026-11-27 20:40:56.170 [LTS_KABOOM-Dimension-0/INFO] DimensionWorker loop finished: dimension=0, acceptedTotal=0, queuedExplosions=0
+2026-11-27 20:40:56.171 [Server thread/INFO] DimensionWorker stop returned: dimension=0, pending=0, alive=false
+2026-11-27 20:40:56.171 [Server thread/INFO] Server snapshots stopping: trackedChunks=0, pendingRequests=0, pendingInitial=0
+2026-11-27 20:40:56.171 [Server thread/INFO] Server chunk listener unregistered: dimension=0
+2026-11-27 20:40:56.171 [Server thread/INFO] Server chunk updates stopping: pendingDirty=0, pendingScan=0
+2026-11-27 20:40:56.171 [Server thread/INFO] Server snapshots stopped

@@ -1,0 +1,23 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "GRG",
+    " I ",
+    "GRG"
+  ],
+  "key" : {
+    "G": {
+      "item": "#GUNPOWDER"
+    },
+    "I": {
+      "item": "#IRON_INGOT"
+    },
+    "R": {
+      "item": "#REDSTONE"
+    }
+  },
+  "result" : {
+    "item": "mcheli:fgm148_bullet",
+    "count": 1
+  }
+}

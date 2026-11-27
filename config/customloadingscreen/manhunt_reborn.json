@@ -1,0 +1,455 @@
+{
+  "renders": [
+    {
+      "image": {
+        "parent": "builtin/image",
+        "image": "customloadingscreen:image/manhunt_reference/black.png",
+        "position_type": "TOP_LEFT",
+        "offset_pos": "TOP_LEFT",
+        "position": {
+          "x": "0",
+          "y": "0",
+          "width": "screen_width",
+          "height": "screen_height"
+        },
+        "texture": {
+          "x": "0",
+          "y": "0",
+          "width": "1",
+          "height": "1"
+        }
+      }
+    },
+    {
+      "image": {
+        "parent": "builtin/image",
+        "image": "customloadingscreen:image/manhunt_reference/background.png",
+        "position_type": "TOP_LEFT",
+        "offset_pos": "TOP_LEFT",
+        "position": {
+          "x": "(screen_width - 1672 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (0) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "y": "(screen_height - 941 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (0) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "width": "(1672) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "height": "(941) * (min(screen_width / 1672.0, screen_height / 941.0))"
+        },
+        "texture": {
+          "x": "0",
+          "y": "0",
+          "width": "1",
+          "height": "1"
+        }
+      }
+    },
+    {
+      "image": {
+        "parent": "builtin/image",
+        "image": "customloadingscreen:image/manhunt_reference/ember.png",
+        "position_type": "TOP_LEFT",
+        "offset_pos": "TOP_LEFT",
+        "position": {
+          "x": "(screen_width - 1672 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (82 + sin(time * 0.35 + 0) * 5) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "y": "(screen_height - 941 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (720 - ((time * 8 + 0) % 160)) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "width": "(9) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "height": "(9) * (min(screen_width / 1672.0, screen_height / 941.0))"
+        },
+        "texture": {
+          "x": "0",
+          "y": "0",
+          "width": "1",
+          "height": "1"
+        }
+      }
+    },
+    {
+      "image": {
+        "parent": "builtin/image",
+        "image": "customloadingscreen:image/manhunt_reference/ember.png",
+        "position_type": "TOP_LEFT",
+        "offset_pos": "TOP_LEFT",
+        "position": {
+          "x": "(screen_width - 1672 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (168 + sin(time * 0.35 + 1) * 5) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "y": "(screen_height - 941 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (510 - ((time * 9 + 33) % 160)) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "width": "(6) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "height": "(6) * (min(screen_width / 1672.0, screen_height / 941.0))"
+        },
+        "texture": {
+          "x": "0",
+          "y": "0",
+          "width": "1",
+          "height": "1"
+        }
+      }
+    },
+    {
+      "image": {
+        "parent": "builtin/image",
+        "image": "customloadingscreen:image/manhunt_reference/ember.png",
+        "position_type": "TOP_LEFT",
+        "offset_pos": "TOP_LEFT",
+        "position": {
+          "x": "(screen_width - 1672 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (323 + sin(time * 0.35 + 2) * 5) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "y": "(screen_height - 941 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (870 - ((time * 10 + 66) % 160)) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "width": "(8) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "height": "(8) * (min(screen_width / 1672.0, screen_height / 941.0))"
+        },
+        "texture": {
+          "x": "0",
+          "y": "0",
+          "width": "1",
+          "height": "1"
+        }
+      }
+    },
+    {
+      "image": {
+        "parent": "builtin/image",
+        "image": "customloadingscreen:image/manhunt_reference/ember.png",
+        "position_type": "TOP_LEFT",
+        "offset_pos": "TOP_LEFT",
+        "position": {
+          "x": "(screen_width - 1672 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (1472 + sin(time * 0.35 + 3) * 5) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "y": "(screen_height - 941 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (680 - ((time * 11 + 99) % 160)) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "width": "(7) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "height": "(7) * (min(screen_width / 1672.0, screen_height / 941.0))"
+        },
+        "texture": {
+          "x": "0",
+          "y": "0",
+          "width": "1",
+          "height": "1"
+        }
+      }
+    },
+    {
+      "image": {
+        "parent": "builtin/image",
+        "image": "customloadingscreen:image/manhunt_reference/ember.png",
+        "position_type": "TOP_LEFT",
+        "offset_pos": "TOP_LEFT",
+        "position": {
+          "x": "(screen_width - 1672 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (1576 + sin(time * 0.35 + 4) * 5) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "y": "(screen_height - 941 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (410 - ((time * 12 + 132) % 160)) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "width": "(5) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "height": "(5) * (min(screen_width / 1672.0, screen_height / 941.0))"
+        },
+        "texture": {
+          "x": "0",
+          "y": "0",
+          "width": "1",
+          "height": "1"
+        }
+      }
+    },
+    {
+      "image": {
+        "parent": "builtin/image",
+        "image": "customloadingscreen:image/manhunt_reference/ember.png",
+        "position_type": "TOP_LEFT",
+        "offset_pos": "TOP_LEFT",
+        "position": {
+          "x": "(screen_width - 1672 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (1611 + sin(time * 0.35 + 5) * 5) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "y": "(screen_height - 941 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (880 - ((time * 13 + 165) % 160)) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "width": "(9) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "height": "(9) * (min(screen_width / 1672.0, screen_height / 941.0))"
+        },
+        "texture": {
+          "x": "0",
+          "y": "0",
+          "width": "1",
+          "height": "1"
+        }
+      }
+    },
+    {
+      "image": {
+        "parent": "builtin/image",
+        "image": "customloadingscreen:image/manhunt_reference/track.png",
+        "position_type": "TOP_LEFT",
+        "offset_pos": "TOP_LEFT",
+        "position": {
+          "x": "(screen_width - 1672 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (463) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "y": "(screen_height - 941 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (818) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "width": "(746) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "height": "(30) * (min(screen_width / 1672.0, screen_height / 941.0))"
+        },
+        "texture": {
+          "x": "0",
+          "y": "0",
+          "width": "1",
+          "height": "1"
+        }
+      }
+    },
+    {
+      "image": {
+        "parent": "builtin/image",
+        "image": "customloadingscreen:image/manhunt_reference/interface.png",
+        "position_type": "TOP_LEFT",
+        "offset_pos": "TOP_LEFT",
+        "position": {
+          "x": "(screen_width - 1672 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (0) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "y": "(screen_height - 941 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (0) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "width": "(1672) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "height": "(941) * (min(screen_width / 1672.0, screen_height / 941.0))"
+        },
+        "texture": {
+          "x": "0",
+          "y": "0",
+          "width": "1",
+          "height": "1"
+        }
+      }
+    },
+    {
+      "image": {
+        "parent": "builtin/image",
+        "image": "customloadingscreen:image/manhunt_reference/logo.png",
+        "position_type": "TOP_LEFT",
+        "offset_pos": "TOP_LEFT",
+        "position": {
+          "x": "(screen_width - 1672 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (555) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "y": "(screen_height - 941 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (545) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "width": "(585) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "height": "(585.0 * 793 / 1983) * (min(screen_width / 1672.0, screen_height / 941.0))"
+        },
+        "texture": {
+          "x": "0",
+          "y": "0",
+          "width": "1",
+          "height": "1"
+        }
+      }
+    },
+    {
+      "image": {
+        "parent": "builtin/image",
+        "image": "customloadingscreen:image/manhunt_reference/fill_glow.png",
+        "position_type": "TOP_LEFT",
+        "offset_pos": "TOP_LEFT",
+        "position": {
+          "x": "(screen_width - 1672 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (463) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "y": "(screen_height - 941 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (811) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "width": "(746 * (min(1.0, max(0.0, percentage)))) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "height": "(44) * (min(screen_width / 1672.0, screen_height / 941.0))"
+        },
+        "texture": {
+          "x": "0",
+          "y": "0",
+          "width": "min(1.0, max(0.0, percentage))",
+          "height": "1"
+        }
+      }
+    },
+    {
+      "image": {
+        "parent": "builtin/image",
+        "image": "customloadingscreen:image/manhunt_reference/fill.png",
+        "position_type": "TOP_LEFT",
+        "offset_pos": "TOP_LEFT",
+        "position": {
+          "x": "(screen_width - 1672 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (463) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "y": "(screen_height - 941 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (818) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "width": "(746 * (min(1.0, max(0.0, percentage)))) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "height": "(30) * (min(screen_width / 1672.0, screen_height / 941.0))"
+        },
+        "texture": {
+          "x": "0",
+          "y": "0",
+          "width": "min(1.0, max(0.0, percentage))",
+          "height": "1"
+        }
+      }
+    },
+    {
+      "image": {
+        "parent": "builtin/image",
+        "image": "customloadingscreen:image/manhunt_reference/ram_cell.png",
+        "position_type": "TOP_LEFT",
+        "offset_pos": "TOP_LEFT",
+        "position": {
+          "x": "(screen_width - 1672 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (1500) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "y": "(screen_height - 941 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (61) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "width": "((mem_percent > 0.0 ? 16 : 0)) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "height": "(16) * (min(screen_width / 1672.0, screen_height / 941.0))"
+        },
+        "texture": {
+          "x": "0",
+          "y": "0",
+          "width": "1",
+          "height": "1"
+        }
+      }
+    },
+    {
+      "image": {
+        "parent": "builtin/image",
+        "image": "customloadingscreen:image/manhunt_reference/ram_cell.png",
+        "position_type": "TOP_LEFT",
+        "offset_pos": "TOP_LEFT",
+        "position": {
+          "x": "(screen_width - 1672 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (1523) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "y": "(screen_height - 941 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (61) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "width": "((mem_percent > 0.2 ? 16 : 0)) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "height": "(16) * (min(screen_width / 1672.0, screen_height / 941.0))"
+        },
+        "texture": {
+          "x": "0",
+          "y": "0",
+          "width": "1",
+          "height": "1"
+        }
+      }
+    },
+    {
+      "image": {
+        "parent": "builtin/image",
+        "image": "customloadingscreen:image/manhunt_reference/ram_cell.png",
+        "position_type": "TOP_LEFT",
+        "offset_pos": "TOP_LEFT",
+        "position": {
+          "x": "(screen_width - 1672 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (1546) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "y": "(screen_height - 941 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (61) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "width": "((mem_percent > 0.4 ? 16 : 0)) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "height": "(16) * (min(screen_width / 1672.0, screen_height / 941.0))"
+        },
+        "texture": {
+          "x": "0",
+          "y": "0",
+          "width": "1",
+          "height": "1"
+        }
+      }
+    },
+    {
+      "image": {
+        "parent": "builtin/image",
+        "image": "customloadingscreen:image/manhunt_reference/ram_cell.png",
+        "position_type": "TOP_LEFT",
+        "offset_pos": "TOP_LEFT",
+        "position": {
+          "x": "(screen_width - 1672 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (1569) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "y": "(screen_height - 941 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (61) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "width": "((mem_percent > 0.6 ? 16 : 0)) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "height": "(16) * (min(screen_width / 1672.0, screen_height / 941.0))"
+        },
+        "texture": {
+          "x": "0",
+          "y": "0",
+          "width": "1",
+          "height": "1"
+        }
+      }
+    },
+    {
+      "image": {
+        "parent": "builtin/image",
+        "image": "customloadingscreen:image/manhunt_reference/ram_cell.png",
+        "position_type": "TOP_LEFT",
+        "offset_pos": "TOP_LEFT",
+        "position": {
+          "x": "(screen_width - 1672 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (1592) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "y": "(screen_height - 941 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (61) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "width": "((mem_percent > 0.8 ? 16 : 0)) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "height": "(16) * (min(screen_width / 1672.0, screen_height / 941.0))"
+        },
+        "texture": {
+          "x": "0",
+          "y": "0",
+          "width": "1",
+          "height": "1"
+        }
+      }
+    },
+    {
+      "image": {
+        "parent": "builtin/text",
+        "image": "textures/font/ascii.png",
+        "position_type": "TOP_LEFT",
+        "offset_pos": "TOP_LEFT",
+        "text": "'RAM Usage: ' + memory_used() + 'MB / ' + memory_max() + 'MB'",
+        "position": {
+          "x": "(screen_width - 1672 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (100) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "y": "(screen_height - 941 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (51) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "width": "(0) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "height": "(0) * (min(screen_width / 1672.0, screen_height / 941.0))"
+        },
+        "colour": "0xFFF3E9E9",
+        "scale": "2.35 * (min(screen_width / 1672.0, screen_height / 941.0))"
+      }
+    },
+    {
+      "image": {
+        "parent": "builtin/text",
+        "image": "textures/font/ascii.png",
+        "position_type": "TOP_LEFT",
+        "offset_pos": "TOP_LEFT",
+        "text": "'Loading Time: ' + floor(time / 60) + 'm ' + floor((time % 60) / 10) + floor(time % 60 % 10) + 's'",
+        "position": {
+          "x": "(screen_width - 1672 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (100) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "y": "(screen_height - 941 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (89) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "width": "(0) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "height": "(0) * (min(screen_width / 1672.0, screen_height / 941.0))"
+        },
+        "colour": "0xFFF3E9E9",
+        "scale": "2.35 * (min(screen_width / 1672.0, screen_height / 941.0))"
+      }
+    },
+    {
+      "image": {
+        "parent": "builtin/text",
+        "image": "textures/font/ascii.png",
+        "position_type": "TOP_LEFT",
+        "offset_pos": "TOP_LEFT",
+        "text": "floor(mem_percent * 100) + '% Used'",
+        "position": {
+          "x": "(screen_width - 1672 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (1375) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "y": "(screen_height - 941 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (59) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "width": "(0) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "height": "(0) * (min(screen_width / 1672.0, screen_height / 941.0))"
+        },
+        "colour": "0xFFF3E9E9",
+        "scale": "2.35 * (min(screen_width / 1672.0, screen_height / 941.0))"
+      }
+    },
+    {
+      "image": {
+        "parent": "builtin/text",
+        "image": "textures/font/ascii.png",
+        "position_type": "TOP_LEFT",
+        "offset_pos": "CENTER",
+        "text": "floor(percentage * 100) + '.' + (floor(percentage * 1000) % 10) + '%'",
+        "position": {
+          "x": "(screen_width - 1672 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (836) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "y": "(screen_height - 941 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (780) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "width": "(0) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "height": "(0) * (min(screen_width / 1672.0, screen_height / 941.0))"
+        },
+        "colour": "0xFFF3E9E9",
+        "scale": "3.0 * (min(screen_width / 1672.0, screen_height / 941.0))"
+      }
+    },
+    {
+      "image": {
+        "parent": "builtin/text",
+        "image": "textures/font/ascii.png",
+        "position_type": "TOP_LEFT",
+        "offset_pos": "CENTER",
+        "text": "is_reloading ? sub_status : (status + ': ' + sub_status)",
+        "position": {
+          "x": "(screen_width - 1672 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (836) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "y": "(screen_height - 941 * (min(screen_width / 1672.0, screen_height / 941.0))) / 2 + (897) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "width": "(0) * (min(screen_width / 1672.0, screen_height / 941.0))",
+          "height": "(0) * (min(screen_width / 1672.0, screen_height / 941.0))"
+        },
+        "colour": "0xFFF3E9E9",
+        "scale": "max(1.0, floor(2.35 * (min(screen_width / 1672.0, screen_height / 941.0)) + 0.5))"
+      }
+    }
+  ],
+  "variables": {
+    "mem_percent": "memory_used() * 1.0 / memory_max()"
+  },
+  "functions": [],
+  "factories": [],
+  "actions": []
+}

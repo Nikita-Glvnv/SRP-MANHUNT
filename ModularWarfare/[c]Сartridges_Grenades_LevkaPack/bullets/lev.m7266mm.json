@@ -1,0 +1,14 @@
+{
+  "internalName": "lev.m7266mm",
+  "maxStackSize": 1,
+  "displayName": "66mm M72 Rocket HEAT",
+  "kaboomEnergy": 900,
+  "renderBulletModel": true,
+  "projectileVelocity": 6,
+  "impactDamage": 100.0,
+  "gravity": -0.0087,
+  "explosionThroughWalls": true,
+  "isSmoke": true,
+  "isExplosion": true,
+  "damageWorld": false
+}

@@ -1,0 +1,39 @@
+{
+  "internalName": "lev.76251_m80",
+  "maxStackSize": 60,
+  "bulletDamageFactor": 19.1675,
+  "bulletAccuracyFactor": 1.05,
+  "bulletPenetrateFactor": 1.5,
+  "bulletBlockPenetrateFactor": 3,
+  "displayName": "7.62x51 M80",
+  "renderBulletModel": true,
+  "isDynamicBullet": false,
+  "sameTextureAsGun": false,
+  "trailTex": "lev.trail1.png",
+  "trailModel": "lev.trail1.obj",
+  "trailGlow": true,
+  "shellModelFileName": "lev.76251_shell.obj",
+  "bulletProperties": {
+    "All": {
+      "knockLevel": 0.40,
+      "knockVerticalLevel": 0.16,
+      "potionEffects": [
+        {
+          "potionEffect": "unluck",
+          "duration": 5,
+          "level": 0
+        },
+        {
+          "potionEffect": "slowness",
+          "duration": 80,
+          "level": 1
+        },
+        {
+          "potionEffect": "immalleable",
+          "duration": 100,
+          "level": 0
+        }
+      ]
+    }
+  }
+}

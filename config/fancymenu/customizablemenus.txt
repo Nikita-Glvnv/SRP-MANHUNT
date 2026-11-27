@@ -1,0 +1,95 @@
+type = customizablemenus
+
+net.minecraft.client.gui.GuiMainMenu {
+}
+
+net.minecraft.client.gui.GuiWorldSelection {
+}
+
+net.minecraft.client.gui.GuiCreateWorld {
+}
+
+net.minecraft.client.gui.GuiWorldEdit {
+}
+
+net.minecraft.client.gui.GuiMultiplayer {
+}
+
+net.minecraft.client.gui.GuiScreenAddServer {
+}
+
+net.minecraft.client.gui.GuiScreenServerList {
+}
+
+net.minecraft.client.multiplayer.GuiConnecting {
+}
+
+net.minecraft.client.gui.GuiDisconnected {
+}
+
+net.minecraft.client.multiplayer.GuiDownloadTerrain {
+}
+
+net.minecraftforge.fml.client.GuiModList {
+}
+
+net.minecraft.client.gui.GuiYesNo {
+}
+
+net.minecraft.client.gui.GuiOptions {
+}
+
+net.minecraft.client.gui.GuiScreenOptionsSounds {
+}
+
+net.minecraft.client.gui.GuiCustomizeSkin {
+}
+
+net.minecraft.client.gui.GuiControls {
+}
+
+net.minecraft.client.gui.GuiLanguage {
+}
+
+net.minecraft.client.gui.ScreenChatOptions {
+}
+
+net.minecraft.client.gui.GuiScreenResourcePacks {
+}
+
+net.minecraft.client.gui.GuiSnooper {
+}
+
+net.minecraft.client.gui.GuiVideoSettings {
+}
+
+net.optifine.gui.GuiDetailSettingsOF {
+}
+
+net.optifine.gui.GuiAnimationSettingsOF {
+}
+
+net.optifine.gui.GuiQualitySettingsOF {
+}
+
+net.optifine.gui.GuiPerformanceSettingsOF {
+}
+
+net.optifine.gui.GuiOtherSettingsOF {
+}
+
+net.optifine.shaders.gui.GuiShaders {
+}
+
+net.optifine.shaders.gui.GuiShaderOptions {
+}
+
+com.ydmsama.entitydistance.client.gui.CustomGuiOptions {
+}
+
+com.pg85.otg.forge.gui.mainmenu.OTGGuiWorldSelection {
+}
+
+com.pg85.otg.forge.gui.presets.OTGGuiPresetList {
+}
+

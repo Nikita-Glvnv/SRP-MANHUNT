@@ -1,0 +1,8 @@
+type = panorama
+
+panorama-meta {
+  name = reborn_infected
+  speed = 0.055
+  fov = 70.0
+  angle = 15.0
+}

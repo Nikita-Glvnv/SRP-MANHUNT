@@ -1,0 +1,6 @@
+{
+  "doSRPLeafDecay": true,
+  "changeSRPMiningLevels": true,
+  "parasitesImplementIOwnable": false,
+  "displayIndevWarning": false
+}

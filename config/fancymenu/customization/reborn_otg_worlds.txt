@@ -1,0 +1,156 @@
+type = menu
+
+customization-meta {
+  identifier = com.pg85.otg.forge.gui.mainmenu.OTGGuiWorldSelection
+  randomgroup = 1
+  renderorder = background
+  randommode = false
+  randomonlyfirsttime = false
+  minimumfmversion = 2.14.9
+  [loading_requirement:fancymenu_loading_requirement_is_world_loaded][requirement_mode:if_not][req_id:reborn_before_world] = 
+}
+
+customization {
+  action = setbackgroundpanorama
+  name = reborn_infected
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = false
+}
+
+customization {
+  action = addtexture
+  path = fancymenu_assets/reborn_v6/panorama_grade.png
+  orientation = top-left
+  x = 0
+  y = 0
+  width = 1
+  height = 1
+  advanced_posx = {"placeholder":"calc","values":{"expression":"0","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"0","decimal":"false"}}
+  advanced_width = {"placeholder":"calc","values":{"expression":"%guiwidth%","decimal":"false"}}
+  advanced_height = {"placeholder":"calc","values":{"expression":"%guiheight%","decimal":"false"}}
+}
+
+customization {
+  action = movebutton
+  identifier = %id=322946%
+  orientation = top-left
+  x = 0
+  y = 0
+  advanced_posx = {"placeholder":"calc","values":{"expression":"floor((%guiwidth%-((357+(%guiwidth%-16)-abs(357-(%guiwidth%-16)))/2))/2+0.5)","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"%guiheight%+(-54)","decimal":"false"}}
+}
+
+customization {
+  action = resizebutton
+  identifier = %id=322946%
+  width = 100
+  height = 20
+  advanced_width = {"placeholder":"calc","values":{"expression":"floor((((357+(%guiwidth%-16)-abs(357-(%guiwidth%-16)))/2)-8)/3)","decimal":"false"}}
+}
+
+customization {
+  action = setbuttonlabel
+  identifier = %id=322946%
+  value = Играть
+}
+
+customization {
+  action = movebutton
+  identifier = %id=442946%
+  orientation = top-left
+  x = 0
+  y = 0
+  advanced_posx = {"placeholder":"calc","values":{"expression":"(floor((%guiwidth%-((357+(%guiwidth%-16)-abs(357-(%guiwidth%-16)))/2))/2+0.5))+(floor((((357+(%guiwidth%-16)-abs(357-(%guiwidth%-16)))/2)-8)/3))+4","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"%guiheight%+(-54)","decimal":"false"}}
+}
+
+customization {
+  action = resizebutton
+  identifier = %id=442946%
+  width = 100
+  height = 20
+  advanced_width = {"placeholder":"calc","values":{"expression":"floor((((357+(%guiwidth%-16)-abs(357-(%guiwidth%-16)))/2)-8)/3)","decimal":"false"}}
+}
+
+customization {
+  action = setbuttonlabel
+  identifier = %id=442946%
+  value = Новый мир
+}
+
+customization {
+  action = movebutton
+  identifier = %id=562946%
+  orientation = top-left
+  x = 0
+  y = 0
+  advanced_posx = {"placeholder":"calc","values":{"expression":"(floor((%guiwidth%-((357+(%guiwidth%-16)-abs(357-(%guiwidth%-16)))/2))/2+0.5))+2*(floor((((357+(%guiwidth%-16)-abs(357-(%guiwidth%-16)))/2)-8)/3))+8","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"%guiheight%+(-54)","decimal":"false"}}
+}
+
+customization {
+  action = resizebutton
+  identifier = %id=562946%
+  width = 100
+  height = 20
+  advanced_width = {"placeholder":"calc","values":{"expression":"((357+(%guiwidth%-16)-abs(357-(%guiwidth%-16)))/2)-8-2*(floor((((357+(%guiwidth%-16)-abs(357-(%guiwidth%-16)))/2)-8)/3))","decimal":"false"}}
+}
+
+customization {
+  action = setbuttonlabel
+  identifier = %id=562946%
+  value = Пресеты OTG
+}
+
+customization {
+  action = movebutton
+  identifier = %id=322970%
+  orientation = top-left
+  x = 0
+  y = 0
+  advanced_posx = {"placeholder":"calc","values":{"expression":"floor((%guiwidth%-((357+(%guiwidth%-16)-abs(357-(%guiwidth%-16)))/2))/2+0.5)","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"%guiheight%+(-30)","decimal":"false"}}
+}
+
+customization {
+  action = resizebutton
+  identifier = %id=322970%
+  width = 100
+  height = 20
+  advanced_width = {"placeholder":"calc","values":{"expression":"floor((((357+(%guiwidth%-16)-abs(357-(%guiwidth%-16)))/2)-4)/2)","decimal":"false"}}
+}
+
+customization {
+  action = setbuttonlabel
+  identifier = %id=322970%
+  value = Удалить
+}
+
+customization {
+  action = movebutton
+  identifier = %id=502970%
+  orientation = top-left
+  x = 0
+  y = 0
+  advanced_posx = {"placeholder":"calc","values":{"expression":"(floor((%guiwidth%-((357+(%guiwidth%-16)-abs(357-(%guiwidth%-16)))/2))/2+0.5))+(floor((((357+(%guiwidth%-16)-abs(357-(%guiwidth%-16)))/2)-4)/2))+4","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"%guiheight%+(-30)","decimal":"false"}}
+}
+
+customization {
+  action = resizebutton
+  identifier = %id=502970%
+  width = 100
+  height = 20
+  advanced_width = {"placeholder":"calc","values":{"expression":"((357+(%guiwidth%-16)-abs(357-(%guiwidth%-16)))/2)-4-(floor((((357+(%guiwidth%-16)-abs(357-(%guiwidth%-16)))/2)-4)/2))","decimal":"false"}}
+}
+
+customization {
+  action = setbuttonlabel
+  identifier = %id=502970%
+  value = Отмена
+}
+

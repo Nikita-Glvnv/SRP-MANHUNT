@@ -1,0 +1,34 @@
+{
+  "internalName": "lev.556_856",
+  "maxStackSize": 60,
+  "bulletDamageFactor": 10.0555,
+  "bulletAccuracyFactor": 1.23,
+  "bulletPenetrateFactor": 1.5,
+  "bulletBlockPenetrateFactor": 3,
+  "displayName": "5.56x45 856",
+  "renderBulletModel": true,
+  "isDynamicBullet": false,
+  "sameTextureAsGun": false,
+  "trailTex": "lev.trail1.png",
+  "trailModel": "lev.trail1.obj",
+  "trailGlow": true,
+  "shellModelFileName": "lev.556_shell.obj",
+  "bulletProperties": {
+    "All": {
+      "knockLevel": 0.30,
+      "knockVerticalLevel": 0.12,
+      "potionEffects": [
+        {
+          "potionEffect": "unluck",
+          "duration": 5,
+          "level": 0
+        },
+        {
+          "potionEffect": "slowness",
+          "duration": 80,
+          "level": 1
+        }
+      ]
+    }
+  }
+}

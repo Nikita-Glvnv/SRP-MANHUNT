@@ -1,0 +1,399 @@
+---- Minecraft Crash Report ----
+// Lolis deobfuscated this stacktrace using MCP's stable-39 mappings.
+// Hey, that tickles! Hehehe!
+
+Time: 2026-11-27 20:03:52 GMT+03:00
+Description: Error executing task
+
+java.util.concurrent.ExecutionException: net.minecraft.util.text.TextComponentTranslationFormatException: Error while parsing: TranslatableComponent{key='s% Unlocked', args=[TranslatableComponent{key='entity.srparasites.sim_squid.name', args=[], siblings=[], style=Style{hasParent=true, color=null, bold=null, italic=null, underlined=null, obfuscated=null, clickEvent=null, hoverEvent=null, insertion=null}}], siblings=[], style=Style{hasParent=false, color=null, bold=null, italic=null, underlined=null, obfuscated=null, clickEvent=null, hoverEvent=null, insertion=null}}
+    at java.util.concurrent.FutureTask.report(Unknown Source)
+    at java.util.concurrent.FutureTask.get(Unknown Source)
+    at net.minecraft.util.Util.runTask(Util.java:531)
+    at net.minecraft.client.Minecraft.runGameLoop(MixinMinecraft.java:996)
+    at net.minecraft.client.Minecraft.run(MixinMinecraft.java:6643)
+    at net.minecraft.client.main.Main.main(Main.java:110)
+    at top.outlands.foundation.LaunchHandler.launch(LaunchHandler.java:125)
+    at top.outlands.foundation.boot.Foundation.main(Foundation.java:59)
+Caused by: net.minecraft.util.text.TextComponentTranslationFormatException: Error while parsing: TranslatableComponent{key='s% Unlocked', args=[TranslatableComponent{key='entity.srparasites.sim_squid.name', args=[], siblings=[], style=Style{hasParent=true, color=null, bold=null, italic=null, underlined=null, obfuscated=null, clickEvent=null, hoverEvent=null, insertion=null}}], siblings=[], style=Style{hasParent=false, color=null, bold=null, italic=null, underlined=null, obfuscated=null, clickEvent=null, hoverEvent=null, insertion=null}}
+    at net.minecraft.util.text.TextComponentTranslation.initializeFromFormat(TextComponentTranslation.java:105)
+    at net.minecraft.util.text.TextComponentTranslation.ensureInitialized(TextComponentTranslation.java:49)
+    at net.minecraft.util.text.TextComponentTranslation.iterator(TextComponentTranslation.java:148)
+    at net.minecraft.util.text.TextComponentBase.getFormattedText(TextComponentBase.java:98)
+    at xaero.common.events.ClientEvents.handleClientChatReceivedEvent(ClientEvents.java:208)
+    at net.minecraftforge.fml.common.eventhandler.ASMEventHandler.invoke(ASMEventHandler.java:79)
+    at net.minecraftforge.fml.common.eventhandler.EventBus.post(EventBus.java:197)
+    at net.minecraftforge.event.ForgeEventFactory.onClientChat(ForgeEventFactory.java:429)
+    at net.minecraft.client.network.NetHandlerPlayClient.handleChat(NetHandlerPlayClient.java:850)
+    at net.minecraft.network.play.server.SPacketChat.processPacket(SPacketChat.java:44)
+    at net.minecraft.network.play.server.SPacketChat.processPacket(SPacketChat.java:12)
+    at net.minecraft.network.PacketThreadUtil$1.run(PacketThreadUtil.java:12)
+    at java.util.concurrent.Executors$RunnableAdapter.call(Unknown Source)
+    at java.util.concurrent.FutureTask.run(Unknown Source)
+    at net.minecraft.util.Util.runTask(Util.java:529)
+    ... 5 more
+Caused by: java.util.UnknownFormatConversionException: Conversion = 'U'
+    at java.util.Formatter$FormatSpecifier.conversion(Unknown Source)
+    at java.util.Formatter$FormatSpecifier.<init>(Unknown Source)
+    at java.util.Formatter$FormatSpecifierParser.parse(Unknown Source)
+    at java.util.Formatter.parse(Unknown Source)
+    at java.util.Formatter.format(Unknown Source)
+    at java.util.Formatter.format(Unknown Source)
+    at java.lang.String.format(Unknown Source)
+    at net.minecraft.util.text.TextComponentTranslation.initializeFromFormat(TextComponentTranslation.java:100)
+    ... 19 more
+
+No Mixin Metadata is found in the Stacktrace.
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- System Details --
+  Minecraft Version: 1.12.2
+  Operating System: Windows 10 (amd64) version 10.0
+  Java Version: 25.0.5, Eclipse Adoptium
+  Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Eclipse Adoptium
+  Memory: 4227858432 bytes (4032 MB) / 8292139008 bytes (7908 MB) up to 8589934592 bytes (8192 MB)
+  JVM Flags: 3 total; -Xms1G -Xmx8G -XX:+UseZGC
+  IntCache: cache: 0, tcache: 0, allocated: 12, tallocated: 94
+  FML: MCP 9.42 LoliASM 5.34 VintageFix 0.7.2 Cleanroom 0.7.14-alpha 152 mods loaded, 152 mods active
+       States: 'U' = Unloaded 'L' = Loaded 'C' = Constructed 'H' = Pre-initialized 'I' = Initialized 'J' = Post-initialized 'A' = Available 'D' = Disabled 'E' = Errored
+       | State  | ID                        | Version                         | Source                                                           |
+       |:------ |:------------------------- |:------------------------------- |:---------------------------------------------------------------- |
+       | LCHIJA | minecraft                 | 1.12.2                          | minecraft.jar                                                    |
+       | LCHIJA | mcp                       | 9.42                            | minecraft.jar                                                    |
+       | LCHIJA | cleanroom                 | 0.7.14-alpha                    | cleanroom-0.7.14-alpha-universal.jar                             |
+       | LCHIJA | cleanmix                  | 0.9.0                           | cleanmix-0.9.0.jar                                               |
+       | LCHIJA | mixinbooter               | 12.1                            | cleanroom-0.7.14-alpha-universal.jar                             |
+       | LCHIJA | configanytime             | 3.0                             | cleanroom-0.7.14-alpha-universal.jar                             |
+       | LCHIJA | fermiumbooter             | 1.6.3                           | cleanroom-0.7.14-alpha-universal.jar                             |
+       | LCHIJA | placeholdername           | 1.0.0                           | groovyscript-1.5.0.jar                                           |
+       | LCHIJA | FML                       | 8.0.99.99                       | cleanroom-0.7.14-alpha-universal.jar                             |
+       | LCHIJA | forge                     | 14.23.5.2864                    | cleanroom-0.7.14-alpha-universal.jar                             |
+       | LCHIJA | creativecoredummy         | 1.0.0                           | minecraft.jar                                                    |
+       | LCHIJA | flare                     | 0.8.0                           | flare-0.8.0.jar                                                  |
+       | LCHIJA | itemphysic                | 1.4.0                           | minecraft.jar                                                    |
+       | LCHIJA | scalar                    | 1.0.0                           | minecraft.jar                                                    |
+       | LCHIJA | xaerolib_core             | 1.12.2-1.0                      | minecraft.jar                                                    |
+       | LCHIJA | xaerominimap_core         | 1.12.2-1.0                      | minecraft.jar                                                    |
+       | LCHIJA | xaeroworldmap_core        | 1.12.2-1.0                      | minecraft.jar                                                    |
+       | LCHIJA | mchcore                   | 1.12.2-1.1                      | minecraft.jar                                                    |
+       | LCHIJA | fugue                     | 0.25.5                          | +Fugue-0.25.5.jar                                                |
+       | LCHIJA | bspkrscore                | 7.6.0.1                         | [1.12]bspkrsCore-universal-7.6.0.1.jar                           |
+       | LCHIJA | treecapitator             | 1.43.0                          | [1.12]TreeCapitator-client-1.43.0.jar                            |
+       | LCHIJA | advancementplaques        | 1.4.10                          | AdvancementPlaques-1.12.2-1.4.10.jar                             |
+       | LCHIJA | aireducer                 | 0.3.0                           | AIReducer-1.12.2-0.3.0.jar                                       |
+       | LCHIJA | jei                       | 4.38.1                          | HadEnoughItems_1.12.2-4.38.1.jar                                 |
+       | LCHIJA | appleskin                 | 1.0.14                          | AppleSkin-mc1.12-1.0.14.jar                                      |
+       | LCHIJA | quark                     | r1.6-179                        | Quark-r1.6-179.jar                                               |
+       | LCHIJA | autoreglib                | 1.3-32                          | AutoRegLib-1.3-32.jar                                            |
+       | LCHIJA | bedrockores               | 1.2.7.42                        | Bedrock Ores-MC1.12-1.2.7.42.jar                                 |
+       | LCHIJA | bettercombat              | 1.5.6-manhunt-helditem-20261022 | better_combat-1.0.jar                                            |
+       | LCHIJA | betterbiomeblend          | 1.12.2-1.2.1-forge              | betterbiomeblend-1.12.2-1.2.1-forge.jar                          |
+       | LCHIJA | bettercaves               | 1.12.2                          | bettercaves-1.12.2-2.0.4.jar                                     |
+       | LCHIJA | betterinvisibility        | 1.0.5                           | betterinvisibility-1.12.2-1.0.5.jar                              |
+       | LCHIJA | bettermineshafts          | 1.12.2-2.2.1                    | BetterMineshaftsForge-1.12.2-2.2.1.jar                           |
+       | LCHIJA | betterquesting            | 3.5.329                         | BetterQuesting-3.5.329.jar                                       |
+       | LCHIJA | bettertitlescreen         | 1.4b                            | BetterTitleScreen-1.12.2-1.4b.jar                                |
+       | LCHIJA | blur                      | 1.0.4-14                        | Blur-1.0.4-14.jar                                                |
+       | LCHIJA | cameraoverhaul            | v2.0.6.3-vintage                | cameraoverhaul-v2.0.6.3-vintage.jar                              |
+       | LCHIJA | celeritasdynamiclights    | 1.2.11                          | celeritasdynamiclights-1.2.11.jar                                |
+       | LCHIJA | celeritas                 | 2.5.0-dev                       | zz-demonica-bundled-celeritas-d94ec1e5-20261014T021746.jar       |
+       | LCHIJA | celeritasextra            | 0.11.1                          | celeritasextra-0.11.1.jar                                        |
+       | LCHIJA | celeritasleafculling      | 1.0.2                           | celeritasleafculling-1.0.2.jar                                   |
+       | LCHIJA | loliasm                   | 5.34                            | chibi-5.34.jar                                                   |
+       | LCHIJA | codechickenlib            | 3.3.10                          | codechickenlib-3.3.10-universal.jar                              |
+       | LCHIJA | redstoneflux              | 2.1.1                           | RedstoneFlux-1.12-2.1.1.1-universal.jar                          |
+       | LCHIJA | cofhcore                  | 4.6.6                           | CoFHCore-1.12.2-4.6.6.1-universal.jar                            |
+       | LCHIJA | cofhworld                 | 1.4.0                           | CoFHWorld-1.12.2-1.4.0.1-universal.jar                           |
+       | LCHIJA | combattagged              | 1.12.2.009                      | CombatTagged-1.12.2.009.jar                                      |
+       | LCHIJA | srparasites               | 1.10.9                          | SRParasites-1.10.9.jar                                           |
+       | LCHIJA | geckolib3                 | 3.0.30                          | geckolib-forge-1.12.2-3.0.31.jar                                 |
+       | LCHIJA | rfp2                      | @VERSION@                       | realfirstperson.jar                                              |
+       | LCHIJA | srpcotesia                | 1.4.0-bleedingedge.3            | srpcotesia-1.12.2-1.4.0-bleedingedge.3-conversion-no-factory.jar |
+       | LCHIJA | vagrantbalance            | 1.8.0-dev.122                   | CotesiaGlomerata-CrimsonEvolution-1.8.0-dev.122.jar              |
+       | LCHIJA | creativecore              | 1.10.0                          | CreativeCore_v1.10.71_mc1.12.2.jar                               |
+       | LCHIJA | customloadingscreen       | 1.12.2-1.5.9                    | CustomLoadingScreen-1.12.2-1.5.9.jar                             |
+       | LCHIJA | deathchest                | 1.6.6-srpmanhunt                | Death-Chest-1.12.2-1.6.6-srpmanhunt.jar                          |
+       | LCHIJA | defaultoptions            | 9.2.8                           | DefaultOptions_1.12.2-9.2.8.jar                                  |
+       | LCHIJA | demonica                  | 0.9.1                           | Demonica-0.9.1.jar                                               |
+       | LCHIJA | despawningspawners        | 1.1                             | despawningspawners-1.12-1.2.0-2.jar                              |
+       | LCHIJA | elegant_networking        | 3.14                            | elegant-networking-1.12-3.14.jar                                 |
+       | LCHIJA | neverenoughanimations     | 1.0.7                           | neverenoughanimations-1.0.7.jar                                  |
+       | LCHIJA | modularui                 | 3.1.6                           | modularui-3.1.6.jar                                              |
+       | LCHIJA | mcheli                    | 1.5                             | mcheli-ce-1.5.1-embedded-recipes.jar                             |
+       | LCHIJA | srpextra                  | 1.10.8                          | SRPExtra-1.10.8.jar                                              |
+       | LCHIJA | srpdeepseadanger          | 1.10.2.4.1                      | SRPDeepSeaDanger-1.10.2.4.1.jar                                  |
+       | LCHIJA | patchouli                 | 1.0-23.6                        | Patchouli-1.0-23.6.jar                                           |
+       | LCHIJA | sanlib                    | 1.6.3                           | SanLib-1.12.2-1.6.3.jar                                          |
+       | LCHIJA | sapturretmod              | 4.0.0-beta.4.6                  | TurretMod-1.12-4.0.0-beta.4.6.jar                                |
+       | LCHIJA | dregorarl_srpmanhunt      | 3.10.80                         | DregoraRL-SRPManhunt-1.12.2-3.10.80.jar                          |
+       | LCHIJA | orelib                    | 3.6.0.1                         | OreLib-1.12.2-3.6.0.1.jar                                        |
+       | LCHIJA | dsurround                 | 3.6.1.0                         | DynamicSurroundings-1.12.2-3.6.1.0.jar                           |
+       | LCHIJA | enhancedvisuals           | 1.3.0                           | EnhancedVisuals_v1.4.4_mc1.12.2.jar                              |
+       | LCHIJA | entitycadence             | 1.0.0                           | entitycadence-1.0.0.jar                                          |
+       | LCHIJA | entityculling             | @VER@                           | entityculling-1.12.2-1.6.3.jar                                   |
+       | LCHIJA | entitydistance            | 1.0.3-srpfix6-dh                | entitydistance-1.0.3-srpfix6-dh.jar                              |
+       | LCHIJA | epicdeathscreen           | 1.0.0                           | epicdeathscreen-forge-1.12.2-1.0.0.jar                           |
+       | LCHIJA | factionlock               | 1.0.8-tetra-parasite-lock       | FactionLockMod-1.0.8-tetra-parasite-lock.jar                     |
+       | LCHIJA | konkrete                  | 1.6.1                           | konkrete_forge_1.6.1_MC_1.12-1.12.2.jar                          |
+       | LCHIJA | fancymenu                 | 2.14.9                          | fancymenu_forge_2.14.9_MC_1.12-1.12.2.jar                        |
+       | LCHIJA | fantasticlib              | 1.12.2.070                      | FantasticLib-1.12.2.070.jar                                      |
+       | LCHIJA | fermiummixins             | 1.0.15                          | FermiumMixins-1.0.15.jar                                         |
+       | LCHIJA | freelook                  | 1.2.2                           | FreeLook-1.2.2.jar                                               |
+       | LCHIJA | great-scrollable-tooltips | 4.3.0+forge                     | great-scrollable-tooltips-4.3.0+forge.jar                        |
+       | LCHIJA | grindstone_legacy         | 1.2                             | grindstone_legacy_1.2_1.12.2.jar                                 |
+       | LCHIJA | groovyscript              | 1.5.0                           | groovyscript-1.5.0.jar                                           |
+       | LCHIJA | hammercore                | 12.2.66                         | HammerLib-1.12.2-12.2.66.jar                                     |
+       | LCHIJA | hitindication             | 1.2.4                           | hitindication-1.12.2-1.2.4.jar                                   |
+       | LCHIJA | koolantsrpreinforcement   | 1.1.1                           | Koolant_SRP_Reinforcement-V1.1.4.jar                             |
+       | LCHIJA | lagbgonrevived            | 1.1.0                           | lagbgonrevived-1.1.0.jar                                         |
+       | LCHIJA | levkaeffects              | 1.0.0                           | LevkaEffects.jar                                                 |
+       | LCHIJA | lts_kaboom                | 0.0                             | lts_kaboom-0.1.jar                                               |
+       | LCHIJA | malisiscore               | 1.12.2-6.5.1-SNAPSHOT           | malisiscore-1.12.2-6.5.1.jar                                     |
+       | LCHIJA | malisisdoors              | ${version}                      | malisisdoors-1.12.2-7.3.0.jar                                    |
+       | LCHIJA | manhuntmenuplates         | 1.0.0                           | ManhuntMenuPlates-1.12.2-1.0.0.jar                               |
+       | LCHIJA | materialchanger           | 1.0                             | materialchanger1.0.3-1.12.2.jar                                  |
+       | LCHIJA | mobends                   | 1.2.2                           | MoBends_1.12.2-1.2.2-20.11.26-all.jar                            |
+       | LCHIJA | modularcontents           | 0.3.1-SRP                       | modularcontents-0.3.1-SRP.jar                                    |
+       | LCHIJA | modularwarfare            | 2024.2.4.6f                     | modularwarfare-shining-srp-ammo-patched.jar                      |
+       | LCHIJA | easyeffect                | 1.0                             | modularwarfare-shining-srp-ammo-patched.jar                      |
+       | LCHIJA | modularmovements          | 1.0                             | modularwarfare-shining-srp-ammo-patched.jar                      |
+       | LCHIJA | safx                      | 1.0.0.0                         | modularwarfare-shining-srp-ammo-patched.jar                      |
+       | LCHIJA | modularprops              | 1.0.0                           | modularwarfare-shining-srp-ammo-patched.jar                      |
+       | LCHIJA | mousetweaks               | 3.2.1                           | mousetweaks-1.12.2-3.2.1.jar                                     |
+       | LCHIJA | theimpossiblelibrary      | 1.12.2-0.3.0                    | theimpossiblelibrary-1.12.2-0.3.0.jar                            |
+       | LCHIJA | musictriggers             | 1.12.2-6.3.1-srp-opt7           | musictriggers-1.12.2-6.3.1-srp-opt7.jar                          |
+       | LCHIJA | nocubessrparmory          | 3.0.0                           | NoCubes_SRP_Combat_Addon_3.0.0.jar                               |
+       | LCHIJA | nocubessrpnests           | 3.0.0                           | NoCubes_SRP_Nests_Addon_3.0.0.jar                                |
+       | LCHIJA | nocubessrpsurvival        | 3.0.0                           | NoCubes_SRP_Survival_Addon_3.0.0.jar                             |
+       | LCHIJA | nocubesrptweaks           | V5.1                            | nocubesrptweaks-V5.1-srp1.10.9-local.jar                         |
+       | LCHIJA | thermalfoundation         | 2.6.7                           | ThermalFoundation-1.12.2-2.6.7.1-universal.jar                   |
+       | LCHIJA | thermalexpansion          | 5.5.7                           | ThermalExpansion-1.12.2-5.5.7.1-universal.jar                    |
+       | LCHIJA | omlib                     | 4.0.1                           | omlib-4.0.1-mc1.12.2-forge.jar                                   |
+       | LCHIJA | openmodularturrets        | 4.0.1                           | openmodularturrets-4.0.1-mc1.12.2-Manhunt-thermal-ammo.jar       |
+       | LCHIJA | openterraingenerator      | v9.9                            | OpenTerrainGenerator-1.12.2-v9.9-population-bounds-fix.jar       |
+       | LCHIJA | parasiteshud              | 1.2.4                           | parasiteshud-1.2.4-srp-1.10.9.jar                                |
+       | LCHIJA | parasitevision            | 1.8.3-srpcotesia-1.4.0          | ParasiteVisionOverlay-1.0.jar                                    |
+       | LCHIJA | particleculling           | v1.4.3                          | particleculling-1.12.2-v1.4.3.jar                                |
+       | LCHIJA | placebo                   | 1.6.0                           | Placebo-1.12.2-1.6.1.jar                                         |
+       | LCHIJA | rebornmenufx              | 1.1.0                           | RebornMenuFX-1.12.2-1.1.0.jar                                    |
+       | LCHIJA | renderlib                 | 1.4.5                           | RenderLib-1.12.2-1.4.5.jar                                       |
+       | LCHIJA | resourceloader            | 1.5.3                           | ResourceLoader-MC1.12.1-1.5.3.jar                                |
+       | LCHIJA | sanplayermodel            | 1.2.2                           | SanLib-1.12.2-1.6.3.jar                                          |
+       | LCHIJA | setbonus                  | 1.12.2.040                      | SetBonus-1.12.2.040.jar                                          |
+       | LCHIJA | shadowindicator           | 0.0.2                           | shadowindicator-0.0.2.jar                                        |
+       | LCHIJA | shouldersurfing           | 2.9.6                           | ShoulderSurfing-1.12.2-2.9.6.jar                                 |
+       | LCHIJA | soundfilters              | 0.14.0_for_1.12                 | SoundFilters-0.14.0_for_1.12.jar                                 |
+       | LCHIJA | srpcalamity               | 0.4.5                           | SRPCalamity-1.12.2-0.4.5-cotesia14.jar                           |
+       | LCHIJA | srpmanhuntsets            | 1.2.6                           | SRPManhunt-FactoryArmorSets-1.2.6.jar                            |
+       | LCHIJA | srpmixins                 | 2.9.7-srp109                    | SRPMixins-2.9.7-srp109-r5-fixed-v2.jar                           |
+       | LCHIJA | srmonstress               | 3.3.0-source                    | SRPNativeMonstress-3.3.1-buildfix-source.jar                     |
+       | LCHIJA | overlast                  | 0.2.9                           | SRPOverLast-1.0.1.jar                                            |
+       | LCHIJA | swparasites               | v5                              | SRPSpartan-V5-NoCubes-COTH-CrossbowCraft-FIX.jar                 |
+       | LCHIJA | swparasites_embedded      | 5.0-port                        | SRPSpartan-V5-NoCubes-COTH-CrossbowCraft-FIX.jar                 |
+       | LCHIJA | bq_standard               | 3.4.173                         | StandardExpansion-3.4.173.jar                                    |
+       | LCHIJA | starhunt                  | 10.0.0                          | StarHunt-1.12.2-SINGLE-MOD-10.0.0.jar                            |
+       | LCHIJA | startupflow               | 1.0.2                           | startupflow-1.0.2.jar                                            |
+       | LCHIJA | stepup                    | 1.0.2-mc1.10-1.12.2             | StepUp-1.0.2-mc1.10-1.12.jar                                     |
+       | LCHIJA | tetra                     | 0.39.1                          | tetra-1.12.2-0.39.1-SRP-Balance.jar                              |
+       | LCHIJA | thermaldynamics           | 2.5.6                           | thermaldynamics-1.12.2-2.5.6.1-universal.jar                     |
+       | LCHIJA | universaltweaks           | 1.21.0                          | UniversalTweaks-1.12.2-1.21.0.jar                                |
+       | LCHIJA | valkyrielib               | 1.12.2-2.1.0.0                  | valkyrielib-1.12.2-2.1.0.0.jar                                   |
+       | LCHIJA | vintagefix                | 0.7.2                           | vintagefix-0.7.2.jar                                             |
+       | LCHIJA | visuals                   | 7r                              | Visuals-1.12.2-7r-tetra-fix-nosigcheck.jar                       |
+       | LCHIJA | voicechat_api             | 2.6.20                          | voicechat-forge-1.12.2-2.6.22.jar                                |
+       | LCHIJA | voicechat                 | 1.12.2-2.6.22                   | voicechat-forge-1.12.2-2.6.22.jar                                |
+       | LCHIJA | weaponmaster_ydm          | 4.2.3                           | weaponmaster_ydm-forge-1.12.2-4.2.3.jar                          |
+       | LCHIJA | wi-zoom                   | 1.0                             | wi-zoom-v1.1-MC1.12.2-release.jar                                |
+       | LCHIJA | worldedit                 | 6.1.10                          | worldedit-forge-mc1.12.2-6.1.10-dist.jar                         |
+       | LCHIJA | xaerolib                  | 1.7.3                           | xaerolib-forge-1.12.2-1.7.3.jar                                  |
+       | LCHIJA | xaeroworldmap             | 1.47.0                          | xaeroworldmap-forge-1.12.2-1.47.0.jar                            |
+       | LCHIJA | xaerominimap              | 26.6.0                          | xaerominimap-forge-1.12.2-26.6.0.jar                             |
+       | LCHIJA | xaeroplus                 | 200                             | XaeroPlus-200+forge-1.12.2-WM1.47.0-MM26.6.0.jar                 |
+       | LCHIJA | recipehandler             | 0.15-b2                         | YARCF-0.15-b2(1.12.2).jar                                        |
+       
+       Potentially tampered mods:
+       CoFHWorld-1.12.2-1.4.0.1-universal.jar
+       RedstoneFlux-1.12-2.1.1.1-universal.jar
+       ThermalFoundation-1.12.2-2.6.7.1-universal.jar
+       ThermalExpansion-1.12.2-5.5.7.1-universal.jar
+       thermaldynamics-1.12.2-2.5.6.1-universal.jar
+  Cleanroom Version: 0.7.14-alpha
+  Loaded coremods (and transformers): Entity Cadence (entitycadence-1.0.0.jar)
+                                        
+                                      Flare Coremod (flare-0.8.0.jar)
+                                        
+                                      EntryPoint (!!manhunt-bootstrap-1.0.jar)
+                                        
+                                      SRPCalamityCore (SRPCalamity-1.12.2-0.4.5-cotesia14.jar)
+                                        
+                                      MCHCore (mcheli-ce-1.5.1-embedded-recipes.jar)
+                                        com.norwood.mcheli.core.AviatorCodeGeneratorTransformer
+                                      ScalarLoadingPlugin (Scalar Legacy-1.0.1.jar)
+                                        
+                                      ItemPatchingLoader (ItemPhysic_Full_1.4.37_mc1.12.2.jar)
+                                        com.creativemd.itemphysic.ItemTransformer
+                                      Celeritas (zz-demonica-bundled-celeritas-d94ec1e5-20261014T021746.jar)
+                                        
+                                      EntityCullingEarlyLoader (entityculling-1.12.2-1.6.3.jar)
+                                        
+                                      FMCore (fancymenu_forge_2.14.9_MC_1.12-1.12.2.jar)
+                                        
+                                      CeleritasLeafCullingLoadingPlugin (celeritasleafculling-1.0.2.jar)
+                                        
+                                      WiZoomCoreMod (wi-zoom-v1.1-MC1.12.2-release.jar)
+                                        
+                                      Better Biome Blend (betterbiomeblend-1.12.2-1.2.1-forge.jar)
+                                        
+                                      ParticleCullingLoadingPlugin (particleculling-1.12.2-v1.4.3.jar)
+                                        
+                                      GroovyScript-Core (groovyscript-1.5.0.jar)
+                                        
+                                      MusicTriggersMixins (musictriggers-1.12.2-6.3.1-srp-opt7.jar)
+                                        
+                                      CorePlugin (xaerolib-forge-1.12.2-1.7.3.jar)
+                                        xaero.lib.core.transformer.PlayerListTransformer
+                                        xaero.lib.core.transformer.EntityPlayerMPTransformer
+                                        xaero.lib.core.transformer.NetHandlerPlayClientTransformer
+                                        xaero.lib.core.transformer.WorldClientTransformer
+                                      LoliASM (chibi-5.34.jar)
+                                        
+                                      SodiumDynamicLightsLoadingPlugin (celeritasdynamiclights-1.2.11.jar)
+                                        
+                                      DeathChestGraveProtection (Death-Chest-1.12.2-1.6.6-srpmanhunt.jar)
+                                        net.smileycorp.deathchest.core.DeathChestTransformer
+                                      ManhuntMenuListPanels (ManhuntMenuPlates-1.12.2-1.0.0.jar)
+                                        ru.manhunt.menuplates.MenuPlateTransformer
+                                      SRPCotesiaCore (srpcotesia-1.12.2-1.4.0-bleedingedge.3-conversion-no-factory.jar)
+                                        
+                                      NEACore (neverenoughanimations-1.0.7.jar)
+                                        
+                                      RenderLibPlugin (RenderLib-1.12.2-1.4.5.jar)
+                                        
+                                      Manhunt MWF Demonica compatibility (Manhunt-MWF-Demonica-Compat-1.1.jar)
+                                        manhunt.mwfcompat.Transformer
+                                      VintageFix (vintagefix-0.7.2.jar)
+                                        org.embeddedt.vintagefix.transformer.ASMModParserTransformer
+                                      StartupFlow (startupflow-1.0.2.jar)
+                                        
+                                      ModularUI-Core (modularui-3.1.6.jar)
+                                        com.cleanroommc.modularui.core.ClassTransformer
+                                      XaeroMinimapPlugin (xaerominimap-forge-1.12.2-26.6.0.jar)
+                                        xaero.common.core.transformer.ChunkTransformer
+                                        xaero.common.core.transformer.NetHandlerPlayClientTransformer
+                                        xaero.common.core.transformer.EntityPlayerTransformer
+                                        xaero.common.core.transformer.AbstractClientPlayerTransformer
+                                        xaero.common.core.transformer.WorldClientTransformer
+                                        xaero.common.core.transformer.EntityPlayerMPTransformer
+                                        xaero.common.core.transformer.EntityPlayerSPTransformer
+                                        xaero.common.core.transformer.PlayerListTransformer
+                                        xaero.common.core.transformer.SaveFormatTransformer
+                                        xaero.common.core.transformer.GuiIngameForgeTransformer
+                                        xaero.common.core.transformer.KeyBindingTransformer
+                                        xaero.common.core.transformer.MinecraftServerTransformer
+                                        xaero.common.core.transformer.ModelRendererTransformer
+                                        xaero.common.core.transformer.ClientWaystonesTransformer
+                                      OTGCorePlugin (OpenTerrainGenerator-1.12.2-v9.9-population-bounds-fix.jar)
+                                        com.pg85.otg.forge.asm.excluded.OTGClassTransformer
+                                      UniversalTweaksCore (UniversalTweaks-1.12.2-1.21.0.jar)
+                                        
+                                      Quark Plugin (Quark-r1.6-179.jar)
+                                        vazkii.quark.base.asm.ClassTransformer
+                                      HCASM (HammerLib-1.12.2-12.2.66.jar)
+                                        com.zeitheron.hammercore.asm.HammerCoreTransformer
+                                      BlurPlugin (Blur-1.0.4-14.jar)
+                                        com.tterrag.blur.BlurTransformer
+                                      LoadingPlugin (ResourceLoader-MC1.12.1-1.5.3.jar)
+                                        lumien.resourceloader.asm.ClassTransformer
+                                      MalisisCorePlugin (malisiscore-1.12.2-6.5.1.jar)
+                                        
+                                      Demonica (Demonica-0.9.1.jar)
+                                        com.demonica.loading.fml.transformers.StellarCoreHudCachingCompatTransformer
+                                        com.demonica.loading.fml.transformers.GnetumHudCachingCompatTransformer
+                                        com.gtnewhorizons.angelica.loading.fml.transformers.EarlyRedirectorTransformer
+                                      XaeroWorldMapPlugin (xaeroworldmap-forge-1.12.2-1.47.0.jar)
+                                        xaero.map.core.transformer.ChunkTransformer
+                                        xaero.map.core.transformer.NetHandlerPlayClientTransformer
+                                        xaero.map.core.transformer.EntityPlayerTransformer
+                                        xaero.map.core.transformer.AbstractClientPlayerTransformer
+                                        xaero.map.core.transformer.WorldClientTransformer
+                                        xaero.map.core.transformer.EntityPlayerMPTransformer
+                                        xaero.map.core.transformer.PlayerListTransformer
+                                        xaero.map.core.transformer.SaveFormatTransformer
+                                        xaero.map.core.transformer.BiomeColorHelperTransformer
+                                        xaero.map.core.transformer.MinecraftServerTransformer
+                                        xaero.map.core.transformer.MinecraftTransformer
+                                      MixinLoaderForge (XaeroPlus-200+forge-1.12.2-WM1.47.0-MM26.6.0.jar)
+                                        
+                                      SRP Manhunt Vagrant Balance Core (CotesiaGlomerata-CrimsonEvolution-1.8.0-dev.122.jar)
+                                        com.srpmanhunt.vagrantbalance.core.InfestedBlockRandomTickTransformer
+                                        com.srpmanhunt.vagrantbalance.core.ParasiteWorldInfectionTransformer
+                                        com.srpmanhunt.vagrantbalance.core.PressHandlerTransformer
+                                        com.srpmanhunt.vagrantbalance.core.DirectParasiteStateTransformer
+                                        com.srpmanhunt.vagrantbalance.core.ParasitePlayerBloomTransformer
+                                        com.srpmanhunt.vagrantbalance.core.ParasiteInteractionsTransformer
+                                        com.srpmanhunt.vagrantbalance.core.RequiemFactoryCopyTransformer
+                                        com.srpmanhunt.vagrantbalance.core.ParasiteSetDeadTransformer
+                                        com.srpmanhunt.vagrantbalance.core.LatchConversionTransformer
+                                        com.srpmanhunt.vagrantbalance.core.LatchHitTransformer
+                                        com.srpmanhunt.vagrantbalance.core.FactoryTransformer
+                                        com.srpmanhunt.vagrantbalance.core.ProgressionTransformer
+                                        com.srpmanhunt.vagrantbalance.core.PlayerTickTransformer
+                                        com.srpmanhunt.vagrantbalance.core.GhastlyBandageTransformer
+                                        com.srpmanhunt.vagrantbalance.core.PlayerFootstepTransformer
+                                        com.srpmanhunt.vagrantbalance.core.DynamicSurroundingsTransformer
+                                        com.srpmanhunt.vagrantbalance.core.ParasiteOverlayTransformer
+                                        com.srpmanhunt.vagrantbalance.core.CotesiaAbilityIconTransformer
+                                      SRPCoreMod (SRParasites-1.10.9.jar)
+                                        
+                                      TransformLoader (DynamicSurroundings-1.12.2-3.6.1.0.jar)
+                                        
+                                      SRPMixinsPlugin (SRPMixins-2.9.7-srp109-r5-fixed-v2.jar)
+                                        
+                                      FermiumMixins (FermiumMixins-1.0.15.jar)
+                                        
+                                      KonkreteCore (konkrete_forge_1.6.1_MC_1.12-1.12.2.jar)
+                                        
+                                      Fugue (+Fugue-0.25.5.jar)
+                                        
+                                      modularwarfare (modularwarfare-shining-srp-ammo-patched.jar)
+                                        com.modularwarfare.core.net.optifine.shaders.ShadersRender
+                                        com.modularwarfare.core.net.minecraft.entity.player.EntityLivingBase
+                                        com.modularwarfare.core.net.com.modularwarfare.NMSHelperTransformer
+                                        com.modularwarfare.core.compat.MultiArmorCompatTransformer
+                                        mchhui.modularmovements.coremod.minecraft.EntityPlayerSP
+                                        mchhui.modularmovements.coremod.minecraft.Entity
+                                      CreativePatchingLoader (CreativeCore_v1.10.71_mc1.12.2.jar)
+                                        
+                                      SWParasites Shining Shield and Hijacked COTH Hook (SRPSpartan-V5-NoCubes-COTH-CrossbowCraft-FIX.jar)
+                                        com.existingeevee.swparasites.embedded.asm.ArrowAccessorTransformer
+                                        com.existingeevee.swparasites.embedded.asm.ModularWarfareShotTransformer
+                                        com.existingeevee.swparasites.embedded.asm.CothTransformer
+                                      ClsPlugin (CustomLoadingScreen-1.12.2-1.5.9.jar)
+                                        alexiil.mc.mod.load.coremod.ClsTransformer
+                                      ShoulderPlugin (ShoulderSurfing-1.12.2-2.9.6.jar)
+                                        com.teamderpy.shouldersurfing.asm.ShoulderTransformer
+  GL info: ' Vendor: 'ATI Technologies Inc.' Version: '4.6.0 Compatibility Profile Context 26.11.2.261112' Renderer: 'AMD Radeon RX 6600'
+  HammerLib Debug Information: Dependent Mods:
+                               -Visuals (visuals) @ 7r
+  Patchouli open book context: n/a
+  Suspected Mods: java.lang.RuntimeException: java.lang.NoSuchMethodException: net.minecraft.launchwrapper.LaunchClassLoader.untransformName(java.lang.String)
+                      at zone.rong.loliasm.common.crashes.ModIdentifier.untransformName(ModIdentifier.java:87)
+                      at zone.rong.loliasm.common.crashes.ModIdentifier.identifyFromClass(ModIdentifier.java:52)
+                      at zone.rong.loliasm.common.crashes.ModIdentifier.identifyFromStacktrace(ModIdentifier.java:34)
+                      at net.minecraft.crash.CrashReport.mdd5fb29$loliasm$lambda$afterPopulateEnvironment$0$0(CrashReport.java:550)
+                      at net.minecraft.crash.CrashReportCategory.func_189529_a(CrashReportCategory.java:87)
+                      at net.minecraft.crash.CrashReport.handler$zih000$loliasm$afterPopulateEnvironment(CrashReport.java:548)
+                      at net.minecraft.crash.CrashReport.func_71504_g(CrashReport.java:107)
+                      at net.minecraft.crash.CrashReport.<init>(CrashReport.java:44)
+                      at net.minecraft.util.Util.func_181617_a(Util.java:533)
+                      at net.minecraft.client.Minecraft.func_71411_J(MixinMinecraft.java:996)
+                      at net.minecraft.client.Minecraft.func_99999_d(MixinMinecraft.java:6643)
+                      at net.minecraft.client.main.Main.main(Main.java:110)
+                      at top.outlands.foundation.LaunchHandler.launch(LaunchHandler.java:125)
+                      at top.outlands.foundation.boot.Foundation.main(Foundation.java:59)
+                  Caused by: java.lang.NoSuchMethodException: net.minecraft.launchwrapper.LaunchClassLoader.untransformName(java.lang.String)
+                      at java.base/java.lang.Class.getDeclaredMethod(Unknown Source)
+                      at zone.rong.loliasm.common.crashes.ModIdentifier.untransformName(ModIdentifier.java:83)
+                      ... 13 more

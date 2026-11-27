@@ -1,0 +1,26 @@
+{
+  "enable_debug_tab": false,
+  "performance": {
+    "use_fast_block_renderer": true
+  },
+  "advanced": {
+    "allow_direct_memory_access": true,
+    "streaming_upload_strategy": "MAP_BUFFER_RANGE",
+    "opengl_profile": "AUTO"
+  },
+  "debug": {
+    "enable_production_diagnostics": true,
+    "ignore_framebuffer_errors": false,
+    "enable_gl_debug": false,
+    "enable_lwjgl_debug": false,
+    "enable_pbr_debug": false,
+    "enable_cloud_control_debug": false,
+    "enable_perf_debug": false,
+    "enable_gpu_perf_debug": false,
+    "enable_frame_gl_error_check": false,
+    "enable_post_render_gl_error_check": false,
+    "enable_redirector_debug": false,
+    "enable_redirector_log_spam": false,
+    "enable_redirector_class_dump": false
+  }
+}

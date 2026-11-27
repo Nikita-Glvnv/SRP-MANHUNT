@@ -1,0 +1,20 @@
+{
+  "internalName": "lev.vgm93100",
+  "maxStackSize": 3,
+  "displayName": "43mm VGM-93.100",
+  "kaboomEnergy": 250,
+  "renderBulletModel": true,
+  "projectileVelocity": 5,
+  "impactDamage": 22.7,
+  "gravity": -0.05,
+  "isSmoke": false,
+  "isExplosion": true,
+  "damageWorld": false,
+  "causesFire": true,
+  "fireLifeTime": 2,
+  "fireDuration": 2,
+  "fireDamage": 3,
+  "explosionFireLevel": 2,
+  "shellSound": "casing_gauge",
+  "shellModelFileName": "lev.vgm93100_shell.obj"
+}

@@ -1,0 +1,26 @@
+{
+  "type": "forge:ore_shaped",
+  "pattern": [
+    "GDG",
+    "III",
+    "IRI"
+  ],
+  "key" : {
+    "G": {
+      "item": "#GLASS"
+    },
+    "I": {
+      "item": "#IRON_INGOT"
+    },
+    "R": {
+      "item": "#REDSTONE_BLOCK"
+    },
+    "D": {
+      "item": "#DIAMOND"
+    }
+  },
+  "result" : {
+    "item": "mcheli:fgm148",
+    "count": 1
+  }
+}

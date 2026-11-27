@@ -1,0 +1,83 @@
+type = menu
+
+customization-meta {
+  identifier = net.minecraft.client.gui.GuiMainMenu
+  randomgroup = 1
+  renderorder = foreground
+  randommode = false
+  randomonlyfirsttime = false
+  minimumfmversion = 2.14.9
+  [loading_requirement:fancymenu_loading_requirement_is_world_loaded][requirement_mode:if_not][req_id:reborn_before_world] = 
+  [loading_requirement:fancymenu_visibility_requirement_is_number][requirement_mode:if][req_id:reborn_label_scale] = ["mode":"bigger-than-or-equals","number":"%guiwidth%","compare_with":"600"]$
+}
+
+customization {
+  action = addtext
+  value = Одиночная игра
+  orientation = top-left
+  x = 0
+  y = 0
+  advanced_posx = {"placeholder":"calc","values":{"expression":"%guiwidth%*.825","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"((%guiheight%-(5*(((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2)+40))/2)+0*((((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2)+10)+(((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2)/2-6.0","decimal":"false"}}
+  alignment = centered
+  scale = 1.5
+  shadow = true
+  base_color = #fff0f3
+}
+
+customization {
+  action = addtext
+  value = Сетевая игра
+  orientation = top-left
+  x = 0
+  y = 0
+  advanced_posx = {"placeholder":"calc","values":{"expression":"%guiwidth%*.825","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"((%guiheight%-(5*(((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2)+40))/2)+1*((((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2)+10)+(((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2)/2-6.0","decimal":"false"}}
+  alignment = centered
+  scale = 1.5
+  shadow = true
+  base_color = #fff0f3
+}
+
+customization {
+  action = addtext
+  value = Настройки
+  orientation = top-left
+  x = 0
+  y = 0
+  advanced_posx = {"placeholder":"calc","values":{"expression":"%guiwidth%*.825","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"((%guiheight%-(5*(((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2)+40))/2)+2*((((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2)+10)+(((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2)/2-6.0","decimal":"false"}}
+  alignment = centered
+  scale = 1.5
+  shadow = true
+  base_color = #e9cbd4
+}
+
+customization {
+  action = addtext
+  value = Моды
+  orientation = top-left
+  x = 0
+  y = 0
+  advanced_posx = {"placeholder":"calc","values":{"expression":"%guiwidth%*.825","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"((%guiheight%-(5*(((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2)+40))/2)+3*((((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2)+10)+(((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2)/2-6.0","decimal":"false"}}
+  alignment = centered
+  scale = 1.5
+  shadow = true
+  base_color = #e9cbd4
+}
+
+customization {
+  action = addtext
+  value = Выход из игры
+  orientation = top-left
+  x = 0
+  y = 0
+  advanced_posx = {"placeholder":"calc","values":{"expression":"%guiwidth%*.825","decimal":"false"}}
+  advanced_posy = {"placeholder":"calc","values":{"expression":"((%guiheight%-(5*(((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2)+40))/2)+4*((((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2)+10)+(((%guiwidth%*.0476)+(%guiheight%*.10)-abs((%guiwidth%*.0476)-(%guiheight%*.10)))/2)/2-6.0","decimal":"false"}}
+  alignment = centered
+  scale = 1.5
+  shadow = true
+  base_color = #e9cbd4
+}
+

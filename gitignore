@@ -1,0 +1,76 @@
+# SRP Manhunt - Minecraft / PrismLauncher
+# Cleanroom bootstrap: installed runtime and download cache
+/manhunt-bootstrap/state/
+/manhunt-bootstrap/cache/
+
+# Generated Minecraft / mod caches
+/cache/
+/vintagefix/transformerCache/
+/mods/memory_repo/
+/config/cleanroom_load_timings.dat
+/config/spark/tmp/
+/config/spark/tmp-client/
+/config/fantasticlib/reference/
+/groovy/sideOnlyGenerated.json
+
+# Logs and crash reports
+/logs/
+/crash-reports/
+*.log
+*.log.gz
+hs_err_pid*.log
+replay_pid*.log
+*.hprof
+*.errored
+
+# Local worlds, backups and map / waypoint data
+/saves/
+/backups/
+/screenshots/
+/xaero/
+/XaeroWaypoints_BACKUP*/
+
+# Local client state (shared defaults remain in config/defaultoptions)
+/options.txt
+/optionsof.txt
+/servers.dat
+/servers.dat_old
+/usercache.json
+/usernamecache.json
+/knownkeys.txt
+/hei_bookmarks.ini
+/hei_favorites.ini
+/patchouli_data.json
+/.curseclient
+/minecraftinstance.json
+/fancymenu_data/last_world.fmdata
+/ModularContents/modularcontents_favorites.txt
+/config/jei/worldSettings.cfg
+/config/voicechat/player-volumes.properties
+/config/voicechat/category-volumes.properties
+/config/voicechat/voicechat-volumes.properties
+/config/voicechat/username-cache.json
+
+# Local development and OS files
+/.idea/
+/.vscode/
+/.gradle/
+/build/
+*.iml
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.swp
+/.env
+/.env.*
+!/.env.example
+/filelist.txt
+
+# Intentionally kept:
+# mods/*.jar, mods/1.12.2/, mods/OpenTerrainGenerator/
+# config/ (including defaultoptions), groovy scripts, content packs
+# ModularWarfare/, ModularContents/, mcheli_addons/, resources/
+# resourcepacks/, shaderpacks/, fancymenu_assets/, fonts/
+# manhunt-bootstrap/bootstrap.jar, Install.ps1, payload.properties,
+# manhunt-bootstrap/runtime-windows-x64.zip (check size before push)
