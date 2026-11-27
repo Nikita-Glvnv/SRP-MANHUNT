@@ -1,0 +1,84 @@
+# Manhunt Bootstrap
+/manhunt-bootstrap/state/
+/manhunt-bootstrap/cache/
+/manhunt-bootstrap/seed-*/
+
+# Generated caches
+/cache/
+/mods/memory_repo/
+/vintagefix/transformerCache/
+/groovy/sideOnlyGenerated.json
+
+# Diagnostics
+/config/cleanroom_load_timings.dat
+/config/customloadingscreen_timings.nbt
+/config/spark/tmp/
+/config/spark/tmp-client/
+/config/fantasticlib/reference/
+
+# Local player settings
+/.curseclient
+/minecraftinstance.json
+/options.txt
+/optionsof.txt
+/knownkeys.txt
+/patchouli_data.json
+/usercache.json
+/usernamecache.json
+/hei_bookmarks.ini
+/hei_favorites.ini
+
+# Local mod data
+/ModularContents/modularcontents_favorites.txt
+/config/cleanroom_mod_list_favourites.txt
+/config/jei/worldSettings.cfg
+/config/fancymenu/user_variables.db
+/fancymenu_data/last_world.fmdata
+
+# Voice Chat
+/config/voicechat/player-volumes.properties
+/config/voicechat/category-volumes.properties
+/config/voicechat/voicechat-volumes.properties
+/config/voicechat/username-cache.json
+
+# Local maps and worlds
+/xaero/
+/XaeroWaypoints_BACKUP*/
+/saves/
+/screenshots/
+/backups/
+
+# Logs and crashes
+/logs/
+/crash-reports/
+*.log
+*.log.gz
+*.hprof
+*.errored
+*.tmp
+*.swp
+*.bak
+hs_err_pid*
+replay_pid*
+
+# Development
+/.idea/
+/.vscode/
+/.gradle/
+/build/
+*.iml
+
+# System files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Sensitive data
+.env
+.env.*
+!.env.example
+
+# Temporary scripts
+/filelist.txt
+/lfs-debug.txt
+/push-srp-in-parts.ps1
