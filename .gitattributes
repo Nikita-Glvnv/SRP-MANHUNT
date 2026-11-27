@@ -1,0 +1,2 @@
+manhunt-bootstrap/runtime-windows-x64.zip filter=lfs diff=lfs merge=lfs -text
+mods/SRParasites-1.10.9.jar filter=lfs diff=lfs merge=lfs -text
