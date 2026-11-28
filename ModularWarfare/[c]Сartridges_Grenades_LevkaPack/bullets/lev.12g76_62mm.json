@@ -1,7 +1,7 @@
 {
   "internalName": "lev.12g76_62mm",
   "maxStackSize": 60,
-  "bulletDamageFactor": 2.652,
+  "bulletDamageFactor": 6.261667,
   "bulletAccuracyFactor": 0.7,
   "displayName": "12/76 Buckshot Magnum 6.2mm",
   "renderBulletModel": true,
@@ -14,8 +14,8 @@
   "shellModelFileName": "lev.12g_shell.obj",
   "bulletProperties": {
     "All": {
-      "knockLevel": 0.30,
-      "knockVerticalLevel": 0.12,
+      "knockLevel": 0.6,
+      "knockVerticalLevel": 0.24,
       "potionEffects": [
         {
           "potionEffect": "unluck",

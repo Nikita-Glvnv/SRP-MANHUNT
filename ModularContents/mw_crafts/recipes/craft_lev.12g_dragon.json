@@ -1,6 +1,6 @@
 {
   "id": "craft_lev.12g_dragon",
-  "category": "Ammo - Tier 3",
+  "category": "Ammo - Tier 5",
   "craftingTime": 100,
   "output": {
     "item": "modularwarfare:lev.12g_dragon",
@@ -11,17 +11,17 @@
     {
       "item": "thermalfoundation:material",
       "count": 2,
-      "meta": 160
+      "meta": 135
     },
     {
-      "item": "srparasites:lurecomponent2",
-      "count": 2,
+      "item": "srparasites:lurecomponent6",
+      "count": 1,
       "meta": 0
     },
     {
       "item": "thermalfoundation:material",
       "count": 2,
-      "meta": 163
+      "meta": 161
     },
     {
       "item": "minecraft:gunpowder",

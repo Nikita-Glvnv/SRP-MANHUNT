@@ -1,7 +1,7 @@
 {
   "internalName": "lev.12g_dragon",
   "maxStackSize": 60,
-  "bulletDamageFactor": 1.4365,
+  "bulletDamageFactor": 19.089583,
   "bulletAccuracyFactor": 2.0,
   "displayName": "12/70 Dragon Breath",
   "renderBulletModel": true,
@@ -14,14 +14,24 @@
   "shellModelFileName": "lev.12g_shell.obj",
   "bulletProperties": {
     "All": {
-      "knockLevel": 0.30,
-      "knockVerticalLevel": 0.12,
-      "fireLevel": 3,
+      "knockLevel": 1.0,
+      "knockVerticalLevel": 0.4,
+      "fireLevel": 5,
       "potionEffects": [
+        {
+          "potionEffect": "unluck",
+          "duration": 5,
+          "level": 0
+        },
         {
           "potionEffect": "slowness",
           "duration": 80,
-          "level": 1
+          "level": 2
+        },
+        {
+          "potionEffect": "immalleable",
+          "duration": 100,
+          "level": 0
         }
       ]
     }

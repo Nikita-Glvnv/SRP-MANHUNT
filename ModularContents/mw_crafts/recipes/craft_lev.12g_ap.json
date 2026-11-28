@@ -1,6 +1,6 @@
 {
   "id": "craft_lev.12g_ap",
-  "category": "Ammo - Tier 5",
+  "category": "Ammo - Tier 3",
   "craftingTime": 100,
   "output": {
     "item": "modularwarfare:lev.12g_ap",
@@ -11,17 +11,17 @@
     {
       "item": "thermalfoundation:material",
       "count": 2,
-      "meta": 135
+      "meta": 160
     },
     {
-      "item": "srparasites:lurecomponent6",
-      "count": 1,
+      "item": "srparasites:lurecomponent2",
+      "count": 2,
       "meta": 0
     },
     {
       "item": "thermalfoundation:material",
       "count": 2,
-      "meta": 161
+      "meta": 163
     },
     {
       "item": "minecraft:gunpowder",

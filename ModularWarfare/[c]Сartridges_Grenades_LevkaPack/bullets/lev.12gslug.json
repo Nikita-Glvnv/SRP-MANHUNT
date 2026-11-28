@@ -8,15 +8,15 @@
   "trailTex": "lev.trail1.png",
   "trailModel": "lev.trail1.obj",
   "trailGlow": true,
-  "bulletDamageFactor": 22.1,
+  "bulletDamageFactor": 20.037333,
   "bulletAccuracyFactor": 0.3,
   "isSlug": true,
   "shellSound": "casing_gauge",
   "shellModelFileName": "lev.12g_shell.obj",
   "bulletProperties": {
     "All": {
-      "knockLevel": 0.30,
-      "knockVerticalLevel": 0.12,
+      "knockLevel": 0.6,
+      "knockVerticalLevel": 0.24,
       "potionEffects": [
         {
           "potionEffect": "unluck",

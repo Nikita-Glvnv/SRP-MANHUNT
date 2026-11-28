@@ -1,7 +1,7 @@
 {
   "internalName": "lev.12g_65mm",
   "maxStackSize": 60,
-  "bulletDamageFactor": 1.615,
+  "bulletDamageFactor": 3.904688,
   "bulletAccuracyFactor": 0.95,
   "displayName": "12/70 Buckshot 6.5mm",
   "renderBulletModel": true,
@@ -14,8 +14,8 @@
   "shellModelFileName": "lev.12g_shell.obj",
   "bulletProperties": {
     "All": {
-      "knockLevel": 0.20,
-      "knockVerticalLevel": 0.08,
+      "knockLevel": 0.4,
+      "knockVerticalLevel": 0.16,
       "potionEffects": [
         {
           "potionEffect": "unluck",
