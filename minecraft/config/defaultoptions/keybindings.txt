@@ -107,7 +107,7 @@ key_key.srpcotesia.mallmenu:21:NONE
 key_key.srpcotesia.orb:25:NONE
 key_key.srpcotesia.leap:45:NONE
 key_key.srpcotesia.leer:34:NONE
-key_key.srpcotesia.tether:47:NONE
+key_key.srpcotesia.tether:48:NONE
 key_key.srpcotesia.descend:45:NONE
 key_key.vagrantbalance.echolocation:47:NONE
 key_Перезагрузить шейдеры:73:NONE
@@ -132,28 +132,6 @@ key_Right Probe:18:NONE
 key_Dodge:56:NONE
 key_key.musictriggers.gui:74:NONE
 key_key.otghud.desc:74:NONE
-key_Camera left:203:NONE
-key_Camera right:205:NONE
-key_Camera closer:200:NONE
-key_Camera farther:208:NONE
-key_Camera up:201:NONE
-key_Camera down:209:NONE
-key_Swap shoulder:74:NONE
-key_Toggle perspective:0:NONE
-key_keybind.universaltweaks.clear_toasts:11:CONTROL
-key_key.push_to_talk:0:NONE
-key_key.whisper:0:NONE
-key_key.mute_microphone:50:NONE
-key_key.disable_voice_chat:49:NONE
-key_key.hide_icons:77:NONE
-key_key.voice_chat:210:NONE
-key_key.voice_chat_settings:0:NONE
-key_key.voice_chat_group:13:NONE
-key_key.voice_chat_toggle_recording:0:NONE
-key_key.voice_chat_adjust_volumes:0:NONE
-key_key.weaponmaster_ydm.opengui:74:NONE
-key_wi-zoom.zoom:-96:NONE
-key_WorldEdit Reference:38:NONE
 key_gui.xaero_open_map:56:NONE
 key_gui.xaero_open_settings:27:NONE
 key_gui.xaero_world_map_server_settings:0:NONE
@@ -183,24 +161,46 @@ key_gui.xaero_toggle_manual_cave_mode:0:NONE
 key_gui.xaero_alternative_list_players:0:NONE
 key_gui.xaero_toggle_tracked_players_on_map:0:NONE
 key_gui.xaero_toggle_tracked_players_in_world:0:NONE
-key_Persist Dim Switch:0:NONE
-key_Switch to End:0:NONE
-key_Show Render Distance WorldMap:0:NONE
-key_Waypoint Beacons:0:NONE
-key_WDL Highlight:0:NONE
-key_Switch to Overworld:0:NONE
-key_Switch to Nether:0:NONE
-key_Show Waypoint Distances:0:NONE
-key_Nether Cave Fix:0:NONE
-key_Portal Highlights:0:NONE
-key_Always Render Player Name:0:NONE
-key_Show Render Distance:0:NONE
-key_null OW Dim Dir:0:NONE
+key_Camera left:203:NONE
+key_Camera right:205:NONE
+key_Camera closer:200:NONE
+key_Camera farther:208:NONE
+key_Camera up:201:NONE
+key_Camera down:209:NONE
+key_Swap shoulder:74:NONE
+key_Toggle perspective:0:NONE
+key_keybind.universaltweaks.clear_toasts:11:CONTROL
+key_key.push_to_talk:0:NONE
+key_key.whisper:0:NONE
+key_key.mute_microphone:50:NONE
+key_key.disable_voice_chat:49:NONE
+key_key.hide_icons:77:NONE
+key_key.voice_chat:210:NONE
+key_key.voice_chat_settings:0:NONE
+key_key.voice_chat_group:78:NONE
+key_key.voice_chat_toggle_recording:0:NONE
+key_key.voice_chat_adjust_volumes:0:NONE
+key_key.weaponmaster_ydm.opengui:74:NONE
+key_wi-zoom.zoom:-96:NONE
+key_WorldEdit Reference:38:NONE
 key_Always Render Player Icon:0:NONE
-key_Baritone Goal Waypoint:0:NONE
-key_PortalSkip Detection:0:NONE
+key_Waypoint Beacons:0:NONE
+key_Show Render Distance:0:NONE
+key_Switch to End:0:NONE
+key_null OW Dim Dir:0:NONE
 key_Save/Load NewChunks to Disk:0:NONE
+key_Always Render Player Name:0:NONE
+key_Show Render Distance WorldMap:0:NONE
 key_NewChunks Highlighting:0:NONE
+key_Switch to Nether:0:NONE
+key_WDL Highlight:0:NONE
+key_Persist Dim Switch:0:NONE
+key_PortalSkip Detection:0:NONE
+key_Baritone Goal Waypoint:0:NONE
+key_Show Waypoint Distances:0:NONE
+key_Switch to Overworld:0:NONE
+key_Portal Highlights:0:NONE
+key_Nether Cave Fix:0:NONE
 key_key.entityculling.toggle:-1:NONE
 key_toolbelt.binding.access:47:NONE
 key_toolbelt.binding.restock:47:SHIFT
