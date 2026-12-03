@@ -550,3 +550,15 @@ item.lev.promedol.name=Syringe with Promedol
 item.lev.sulfadimethoxine.name=Sulfadimethoxine antibacterial tablets
 item.lev.immobilizingsplint.name=Immobilizing splint
 item.lev.aluminumsplint.name=Aluminum immobilizing splint
+# Manhunt: imported heavy vests
+item.lev.juggernaut_body_armor.name=Juggernaut Body Armor
+item.lev.fort_armor.name=6B43 6A Body Armor (Fort)
+item.lev.flyye_field_compact_plate_carrier.name=Molle Plate Carrier (Tan)
+item.lev.molle_black.name=Molle Plate Carrier (Black)
+item.lev.molle_green.name=Molle Plate Carrier (Green)
+item.lev.molle_urban.name=Molle Plate Carrier (Urban)
+item.lev.swat_vest.name=UTG-547 Tactical Vest
+item.lev.usmc_vest.name=Force Recon Vest (Tan)
+item.lev.usmc_vest_black.name=Force Recon Vest (Black)
+item.lev.usmc_vest_green.name=Force Recon Vest (Forest)
+item.lev.usmc_vest_urban.name=Force Recon Vest (Urban)

@@ -1,0 +1,16 @@
+{
+  "internalName": "lev.molle_green",
+  "defense": 0.5,
+  "durability": 35000,
+  "armorTypes": {
+    "vest": {
+      "displayName": "Molle Plate Carrier (Green)"
+    }
+  },
+  "modelSkins": [
+    {
+      "skinAsset": "lev.molle_green",
+      "displayName": "Molle Plate Carrier (Green)"
+    }
+  ]
+}

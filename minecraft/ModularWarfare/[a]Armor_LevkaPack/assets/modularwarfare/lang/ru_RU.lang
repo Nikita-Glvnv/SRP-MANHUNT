@@ -549,3 +549,15 @@ item.lev.promedol.name=Шприц с Промедолом
 item.lev.sulfadimethoxine.name=Противобактериальные таблетки Сульфадиметоксин
 item.lev.immobilizingsplint.name=Шина для переломов
 item.lev.aluminumsplint.name=Алюминиевая шина для переломов
+# Manhunt: imported heavy vests
+item.lev.juggernaut_body_armor.name=Сверхтяжёлый бронежилет «Джаггернаут»
+item.lev.fort_armor.name=Бронежилет 6Б43 6А «Форт»
+item.lev.flyye_field_compact_plate_carrier.name=Molle Plate Carrier (песочный)
+item.lev.molle_black.name=Molle Plate Carrier (чёрный)
+item.lev.molle_green.name=Molle Plate Carrier (зелёный)
+item.lev.molle_urban.name=Molle Plate Carrier (городской)
+item.lev.swat_vest.name=Тактический жилет UTG-547
+item.lev.usmc_vest.name=Force Recon Vest (песочный)
+item.lev.usmc_vest_black.name=Force Recon Vest (чёрный)
+item.lev.usmc_vest_green.name=Force Recon Vest (лесной)
+item.lev.usmc_vest_urban.name=Force Recon Vest (городской)

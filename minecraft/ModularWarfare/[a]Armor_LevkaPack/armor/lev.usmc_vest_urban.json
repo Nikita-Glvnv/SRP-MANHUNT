@@ -1,0 +1,16 @@
+{
+  "internalName": "lev.usmc_vest_urban",
+  "defense": 0.7,
+  "durability": 35000,
+  "armorTypes": {
+    "vest": {
+      "displayName": "Force Recon Vest (Urban)"
+    }
+  },
+  "modelSkins": [
+    {
+      "skinAsset": "lev.usmc_vest_urban",
+      "displayName": "Force Recon Vest (Urban)"
+    }
+  ]
+}

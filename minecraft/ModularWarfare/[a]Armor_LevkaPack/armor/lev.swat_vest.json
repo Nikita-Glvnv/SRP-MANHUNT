@@ -1,0 +1,16 @@
+{
+  "internalName": "lev.swat_vest",
+  "defense": 0.6,
+  "durability": 35000,
+  "armorTypes": {
+    "vest": {
+      "displayName": "UTG-547 Tactical Vest"
+    }
+  },
+  "modelSkins": [
+    {
+      "skinAsset": "lev.swat_vest",
+      "displayName": "UTG-547 Tactical Vest"
+    }
+  ]
+}
