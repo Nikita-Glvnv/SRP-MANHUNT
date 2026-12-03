@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "modularwarfare:items/armor/lev.flyye_field_compact_plate_carrier"
+  }
+}

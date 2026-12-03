@@ -1,0 +1,16 @@
+{
+  "internalName": "lev.usmc_vest",
+  "defense": 0.7,
+  "durability": 35000,
+  "armorTypes": {
+    "vest": {
+      "displayName": "Force Recon Vest (Tan)"
+    }
+  },
+  "modelSkins": [
+    {
+      "skinAsset": "lev.usmc_vest",
+      "displayName": "Force Recon Vest (Tan)"
+    }
+  ]
+}

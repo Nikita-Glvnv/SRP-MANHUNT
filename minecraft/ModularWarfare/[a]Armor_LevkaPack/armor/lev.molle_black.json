@@ -1,0 +1,16 @@
+{
+  "internalName": "lev.molle_black",
+  "defense": 0.5,
+  "durability": 35000,
+  "armorTypes": {
+    "vest": {
+      "displayName": "Molle Plate Carrier (Black)"
+    }
+  },
+  "modelSkins": [
+    {
+      "skinAsset": "lev.molle_black",
+      "displayName": "Molle Plate Carrier (Black)"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "internalName": "lev.juggernaut_body_armor",
+  "defense": 0.8,
+  "durability": 35000,
+  "armorTypes": {
+    "vest": {
+      "displayName": "Juggernaut Body Armor"
+    }
+  },
+  "modelSkins": [
+    {
+      "skinAsset": "lev.juggernaut_body_armor",
+      "displayName": "Juggernaut Body Armor"
+    }
+  ]
+}

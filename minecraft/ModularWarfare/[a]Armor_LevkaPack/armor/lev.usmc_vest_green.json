@@ -1,0 +1,16 @@
+{
+  "internalName": "lev.usmc_vest_green",
+  "defense": 0.7,
+  "durability": 35000,
+  "armorTypes": {
+    "vest": {
+      "displayName": "Force Recon Vest (Forest)"
+    }
+  },
+  "modelSkins": [
+    {
+      "skinAsset": "lev.usmc_vest_green",
+      "displayName": "Force Recon Vest (Forest)"
+    }
+  ]
+}

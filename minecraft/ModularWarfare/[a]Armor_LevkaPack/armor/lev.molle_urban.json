@@ -1,0 +1,16 @@
+{
+  "internalName": "lev.molle_urban",
+  "defense": 0.5,
+  "durability": 35000,
+  "armorTypes": {
+    "vest": {
+      "displayName": "Molle Plate Carrier (Urban)"
+    }
+  },
+  "modelSkins": [
+    {
+      "skinAsset": "lev.molle_urban",
+      "displayName": "Molle Plate Carrier (Urban)"
+    }
+  ]
+}

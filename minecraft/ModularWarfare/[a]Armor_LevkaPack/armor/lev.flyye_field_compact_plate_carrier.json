@@ -1,0 +1,16 @@
+{
+  "internalName": "lev.flyye_field_compact_plate_carrier",
+  "defense": 0.5,
+  "durability": 35000,
+  "armorTypes": {
+    "vest": {
+      "displayName": "Molle Plate Carrier (Tan)"
+    }
+  },
+  "modelSkins": [
+    {
+      "skinAsset": "lev.flyye_field_compact_plate_carrier",
+      "displayName": "Molle Plate Carrier (Tan)"
+    }
+  ]
+}

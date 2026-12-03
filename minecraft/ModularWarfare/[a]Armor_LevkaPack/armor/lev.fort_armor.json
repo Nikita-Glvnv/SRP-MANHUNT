@@ -1,0 +1,16 @@
+{
+  "internalName": "lev.fort_armor",
+  "defense": 0.8,
+  "durability": 35000,
+  "armorTypes": {
+    "vest": {
+      "displayName": "6B43 6A Body Armor (Fort)"
+    }
+  },
+  "modelSkins": [
+    {
+      "skinAsset": "lev.fort_armor",
+      "displayName": "6B43 6A Body Armor (Fort)"
+    }
+  ]
+}
