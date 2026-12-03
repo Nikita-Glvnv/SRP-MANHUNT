@@ -1,0 +1,13 @@
+{
+  "internalName": "lev.mw_assault_backpack_forest",
+  "displayName": "Assault Backpack (Forest)",
+  "size": 16,
+  "allowSmallerBackpackStorage": false,
+  "maxWeaponStorage": 5,
+  "modelSkins": [
+    {
+      "skinAsset": "lev.mw_assault_backpack_forest",
+      "displayName": "Assault Backpack (Forest)"
+    }
+  ]
+}

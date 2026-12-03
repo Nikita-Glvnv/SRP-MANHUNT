@@ -1,0 +1,13 @@
+{
+  "internalName": "lev.mw_pilgrim_backpack",
+  "displayName": "Pilgrim",
+  "size": 34,
+  "allowSmallerBackpackStorage": false,
+  "maxWeaponStorage": 5,
+  "modelSkins": [
+    {
+      "skinAsset": "lev.mw_pilgrim_backpack",
+      "displayName": "Pilgrim"
+    }
+  ]
+}

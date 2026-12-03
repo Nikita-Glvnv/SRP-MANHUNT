@@ -1,0 +1,13 @@
+{
+  "internalName": "lev.mw_f4m_terminator_backpack",
+  "displayName": "F4M Terminator",
+  "size": 35,
+  "allowSmallerBackpackStorage": false,
+  "maxWeaponStorage": 5,
+  "modelSkins": [
+    {
+      "skinAsset": "lev.mw_f4m_terminator_backpack",
+      "displayName": "F4M Terminator"
+    }
+  ]
+}

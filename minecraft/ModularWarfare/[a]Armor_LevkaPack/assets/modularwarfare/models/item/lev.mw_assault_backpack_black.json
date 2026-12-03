@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "modularwarfare:items/backpacks/lev.mw_assault_backpack_black"
+  }
+}

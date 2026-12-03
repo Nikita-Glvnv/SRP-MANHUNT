@@ -1,0 +1,13 @@
+{
+  "internalName": "lev.mw_tru_spec_cordura_backpack_black",
+  "displayName": "Tru-Spec Cordura (Black)",
+  "size": 20,
+  "allowSmallerBackpackStorage": false,
+  "maxWeaponStorage": 5,
+  "modelSkins": [
+    {
+      "skinAsset": "lev.mw_tru_spec_cordura_backpack_black",
+      "displayName": "Tru-Spec Cordura (Black)"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "internalName": "lev.mw_g2_gunslinger2_backpack",
+  "displayName": "G2 Gunslinger II",
+  "size": 10,
+  "allowSmallerBackpackStorage": false,
+  "maxWeaponStorage": 10,
+  "modelSkins": [
+    {
+      "skinAsset": "lev.mw_g2_gunslinger2_backpack",
+      "displayName": "G2 Gunslinger II"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "internalName": "lev.mw_bergen_backpack",
+  "displayName": "Bergen",
+  "size": 36,
+  "allowSmallerBackpackStorage": false,
+  "maxWeaponStorage": 5,
+  "modelSkins": [
+    {
+      "skinAsset": "lev.mw_bergen_backpack",
+      "displayName": "Bergen"
+    }
+  ]
+}

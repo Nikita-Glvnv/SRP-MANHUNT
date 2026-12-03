@@ -562,3 +562,21 @@ item.lev.usmc_vest.name=Force Recon Vest (Tan)
 item.lev.usmc_vest_black.name=Force Recon Vest (Black)
 item.lev.usmc_vest_green.name=Force Recon Vest (Forest)
 item.lev.usmc_vest_urban.name=Force Recon Vest (Urban)
+
+# Manhunt: imported MW backpacks
+item.lev.mw_tactical_push_backpack.name=Tactical Push Pack
+item.lev.mw_combat_sustainment_backpack.name=Combat Sustainment (Tan)
+item.lev.mw_combat_sustainment_backpack_black.name=Combat Sustainment (Black)
+item.lev.mw_combat_sustainment_backpack_forest.name=Combat Sustainment (Forest)
+item.lev.mw_assault_backpack.name=Assault Backpack (Tan)
+item.lev.mw_assault_backpack_black.name=Assault Backpack (Black)
+item.lev.mw_assault_backpack_forest.name=Assault Backpack (Forest)
+item.lev.mw_f5switchbladebackpack.name=F5 Switchblade
+item.lev.mw_tru_spec_cordura_backpack.name=Tru-Spec Cordura (Tan)
+item.lev.mw_tru_spec_cordura_backpack_black.name=Tru-Spec Cordura (Black)
+item.lev.mw_tru_spec_cordura_backpack_forest.name=Tru-Spec Cordura (Forest)
+item.lev.mw_duffle_bag.name=Duffle Bag
+item.lev.mw_pilgrim_backpack.name=Pilgrim
+item.lev.mw_f4m_terminator_backpack.name=F4M Terminator
+item.lev.mw_bergen_backpack.name=Bergen
+item.lev.mw_g2_gunslinger2_backpack.name=G2 Gunslinger II

@@ -1,0 +1,13 @@
+{
+  "internalName": "lev.mw_duffle_bag",
+  "displayName": "Duffle Bag",
+  "size": 24,
+  "allowSmallerBackpackStorage": false,
+  "maxWeaponStorage": 5,
+  "modelSkins": [
+    {
+      "skinAsset": "lev.mw_duffle_bag",
+      "displayName": "Duffle Bag"
+    }
+  ]
+}

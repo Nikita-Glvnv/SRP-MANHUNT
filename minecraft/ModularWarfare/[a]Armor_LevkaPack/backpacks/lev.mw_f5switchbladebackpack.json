@@ -1,0 +1,13 @@
+{
+  "internalName": "lev.mw_f5switchbladebackpack",
+  "displayName": "F5 Switchblade",
+  "size": 16,
+  "allowSmallerBackpackStorage": false,
+  "maxWeaponStorage": 5,
+  "modelSkins": [
+    {
+      "skinAsset": "lev.mw_f5switchbladebackpack",
+      "displayName": "F5 Switchblade"
+    }
+  ]
+}

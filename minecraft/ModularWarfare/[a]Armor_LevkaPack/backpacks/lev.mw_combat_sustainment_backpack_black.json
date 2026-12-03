@@ -1,0 +1,13 @@
+{
+  "internalName": "lev.mw_combat_sustainment_backpack_black",
+  "displayName": "Combat Sustainment (Black)",
+  "size": 10,
+  "allowSmallerBackpackStorage": false,
+  "maxWeaponStorage": 5,
+  "modelSkins": [
+    {
+      "skinAsset": "lev.mw_combat_sustainment_backpack_black",
+      "displayName": "Combat Sustainment (Black)"
+    }
+  ]
+}

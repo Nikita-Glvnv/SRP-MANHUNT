@@ -561,3 +561,21 @@ item.lev.usmc_vest.name=Force Recon Vest (песочный)
 item.lev.usmc_vest_black.name=Force Recon Vest (чёрный)
 item.lev.usmc_vest_green.name=Force Recon Vest (лесной)
 item.lev.usmc_vest_urban.name=Force Recon Vest (городской)
+
+# Manhunt: imported MW backpacks
+item.lev.mw_tactical_push_backpack.name=Сумка Tactical Push
+item.lev.mw_combat_sustainment_backpack.name=Combat Sustainment (песочный)
+item.lev.mw_combat_sustainment_backpack_black.name=Combat Sustainment (чёрный)
+item.lev.mw_combat_sustainment_backpack_forest.name=Combat Sustainment (лесной)
+item.lev.mw_assault_backpack.name=Штурмовой рюкзак (песочный)
+item.lev.mw_assault_backpack_black.name=Штурмовой рюкзак (чёрный)
+item.lev.mw_assault_backpack_forest.name=Штурмовой рюкзак (лесной)
+item.lev.mw_f5switchbladebackpack.name=F5 Switchblade
+item.lev.mw_tru_spec_cordura_backpack.name=Tru-Spec Cordura (песочный)
+item.lev.mw_tru_spec_cordura_backpack_black.name=Tru-Spec Cordura (чёрный)
+item.lev.mw_tru_spec_cordura_backpack_forest.name=Tru-Spec Cordura (лесной)
+item.lev.mw_duffle_bag.name=Вещевой баул
+item.lev.mw_pilgrim_backpack.name=Пилигрим
+item.lev.mw_f4m_terminator_backpack.name=F4M Terminator
+item.lev.mw_bergen_backpack.name=Bergen
+item.lev.mw_g2_gunslinger2_backpack.name=G2 Gunslinger II

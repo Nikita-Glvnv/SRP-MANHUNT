@@ -1,0 +1,13 @@
+{
+  "internalName": "lev.mw_tactical_push_backpack",
+  "displayName": "Tactical Push Pack",
+  "size": 8,
+  "allowSmallerBackpackStorage": false,
+  "maxWeaponStorage": 5,
+  "modelSkins": [
+    {
+      "skinAsset": "lev.mw_tactical_push_backpack",
+      "displayName": "Tactical Push Pack"
+    }
+  ]
+}
