@@ -164,7 +164,7 @@
 	[[triggers.biome]]
 		priority = "9"
 		identifier = "parasite"
-		resource_name = [ "srparasites:biome_parasite" ]
+		resource_name = [ "srparasites:biomeparasite_shrouded" "srparasites:biomeparasite_harlequin" ]
 
 	[[triggers.time]]
 		priority = "10"
