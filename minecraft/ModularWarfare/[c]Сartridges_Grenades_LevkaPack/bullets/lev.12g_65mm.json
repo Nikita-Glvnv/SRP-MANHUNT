@@ -1,6 +1,6 @@
 {
   "internalName": "lev.12g_65mm",
-  "maxStackSize": 60,
+  "maxStackSize": 40,
   "bulletDamageFactor": 3.904688,
   "bulletAccuracyFactor": 0.95,
   "displayName": "12/70 Buckshot 6.5mm",

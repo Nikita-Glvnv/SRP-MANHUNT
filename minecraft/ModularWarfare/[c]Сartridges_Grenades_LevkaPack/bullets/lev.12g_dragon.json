@@ -1,6 +1,6 @@
 {
   "internalName": "lev.12g_dragon",
-  "maxStackSize": 60,
+  "maxStackSize": 40,
   "bulletDamageFactor": 19.089583,
   "bulletAccuracyFactor": 2.0,
   "displayName": "12/70 Dragon Breath",

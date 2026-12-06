@@ -1,6 +1,6 @@
 {
   "internalName": "lev.12g_flechette",
-  "maxStackSize": 60,
+  "maxStackSize": 40,
   "bulletDamageFactor": 6.261667,
   "bulletAccuracyFactor": 1.3,
   "displayName": "12/70 Flechette",

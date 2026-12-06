@@ -1,6 +1,6 @@
 {
   "internalName": "lev.939",
-  "maxStackSize": 60,
+  "maxStackSize": 50,
   "bulletDamageFactor": 7.48,
   "displayName": "9x39 SP-5",
   "renderBulletModel": true,

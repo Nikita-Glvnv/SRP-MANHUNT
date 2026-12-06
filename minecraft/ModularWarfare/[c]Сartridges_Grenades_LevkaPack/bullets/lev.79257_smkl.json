@@ -1,6 +1,6 @@
 {
   "internalName": "lev.79257_smkl",
-  "maxStackSize": 60,
+  "maxStackSize": 50,
   "bulletDamageFactor": 15.1385,
   "bulletAccuracyFactor": 1.07,
   "bulletPenetrateFactor": 1.5,

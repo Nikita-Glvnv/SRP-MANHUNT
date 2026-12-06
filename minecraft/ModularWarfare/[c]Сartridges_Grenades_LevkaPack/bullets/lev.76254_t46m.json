@@ -1,6 +1,6 @@
 {
   "internalName": "lev.76254_t46m",
-  "maxStackSize": 60,
+  "maxStackSize": 40,
   "bulletDamageFactor": 9.775,
   "bulletAccuracyFactor": 1.05,
   "bulletPenetrateFactor": 1.5,

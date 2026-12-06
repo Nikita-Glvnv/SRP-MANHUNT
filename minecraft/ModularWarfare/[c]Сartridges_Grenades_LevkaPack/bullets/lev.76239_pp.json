@@ -1,6 +1,6 @@
 {
   "internalName": "lev.76239_pp",
-  "maxStackSize": 60,
+  "maxStackSize": 50,
   "bulletDamageFactor": 17.391,
   "bulletAccuracyFactor": 1.18,
   "displayName": "7.62x39 PP",

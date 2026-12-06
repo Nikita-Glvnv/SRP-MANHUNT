@@ -1,6 +1,6 @@
 {
   "internalName": "lev.50bmg",
-  "maxStackSize": 60,
+  "maxStackSize": 30,
   "bulletDamageFactor": 38.675,
   "displayName": "50 BMG M33",
   "renderBulletModel": true,

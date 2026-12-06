@@ -1,6 +1,6 @@
 {
   "internalName": "lev.939_pab9",
-  "maxStackSize": 60,
+  "maxStackSize": 50,
   "bulletDamageFactor": 32.3,
   "bulletAccuracyFactor": 1.4,
   "bulletPenetrateFactor": 1.5,

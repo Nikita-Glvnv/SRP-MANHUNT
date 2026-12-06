@@ -1,6 +1,6 @@
 {
   "internalName": "lev.939_sp6",
-  "maxStackSize": 60,
+  "maxStackSize": 50,
   "bulletDamageFactor": 16.5495,
   "bulletAccuracyFactor": 1.2,
   "displayName": "9x39 SP-6",

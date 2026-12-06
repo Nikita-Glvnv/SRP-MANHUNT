@@ -1,6 +1,6 @@
 {
   "internalName": "lev.50bmg_m903",
-  "maxStackSize": 60,
+  "maxStackSize": 30,
   "bulletDamageFactor": 46.75,
   "bulletPenetrateFactor": 1.5,
   "bulletBlockPenetrateFactor": 3,

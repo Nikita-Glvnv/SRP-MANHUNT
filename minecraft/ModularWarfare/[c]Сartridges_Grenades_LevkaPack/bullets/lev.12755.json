@@ -1,6 +1,6 @@
 {
   "internalName": "lev.12755",
-  "maxStackSize": 60,
+  "maxStackSize": 40,
   "bulletDamageFactor": 9.775,
   "displayName": "12.7x55 PS12",
   "renderBulletModel": true,

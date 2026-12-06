@@ -1,6 +1,6 @@
 {
   "internalName": "lev.76254",
-  "maxStackSize": 60,
+  "maxStackSize": 40,
   "bulletDamageFactor": 9.775,
   "bulletPenetrateFactor": 1.5,
   "bulletBlockPenetrateFactor": 3,

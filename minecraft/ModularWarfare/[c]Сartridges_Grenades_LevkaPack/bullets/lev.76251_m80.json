@@ -1,6 +1,6 @@
 {
   "internalName": "lev.76251_m80",
-  "maxStackSize": 60,
+  "maxStackSize": 50,
   "bulletDamageFactor": 19.1675,
   "bulletAccuracyFactor": 1.05,
   "bulletPenetrateFactor": 1.5,

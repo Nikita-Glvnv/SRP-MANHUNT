@@ -1,6 +1,6 @@
 {
   "internalName": "lev.12gslug",
-  "maxStackSize": 60,
+  "maxStackSize": 40,
   "displayName": "12/70 Poleva-3",
   "renderBulletModel": true,
   "isDynamicBullet": false,

@@ -1,6 +1,6 @@
 {
   "internalName": "lev.12g_ap",
-  "maxStackSize": 60,
+  "maxStackSize": 40,
   "displayName": "12/70 AP",
   "renderBulletModel": true,
   "isDynamicBullet": false,
