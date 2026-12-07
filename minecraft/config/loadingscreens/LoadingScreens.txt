@@ -1,0 +1,3 @@
+slides = addAnimatedTexture("top_left", "srpmanhunt_loading:textures/gui/world_slides.png")
+slides.setRelRender(1, 1)
+slides.setUpdateTime(42)
