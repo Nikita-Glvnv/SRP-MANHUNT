@@ -1,0 +1,16 @@
+{
+  "internalName": "lev.vkpo_emr_legs_support",
+  "defense": "0.02",
+  "durability": 50000,
+  "armorTypes": {
+    "legs": {
+      "displayName": "Поножи «ВКПО» (поддержка)"
+    }
+  },
+  "modelSkins": [
+    {
+      "skinAsset": "lev.vkpo_emr",
+      "displayName": "vkpo_emr"
+    }
+  ]
+}

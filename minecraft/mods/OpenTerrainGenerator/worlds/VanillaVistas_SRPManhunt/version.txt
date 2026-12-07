@@ -1,3 +1,0 @@
-MajorVersion: 3
-MinorVersion: 10
-PatchVersion: 80

@@ -1,0 +1,16 @@
+{
+  "internalName": "lev.bdu_woodland_support",
+  "defense": "0.02",
+  "durability": 50000,
+  "armorTypes": {
+    "chest": {
+      "displayName": "Куртка «Вудленд» (поддержка)"
+    }
+  },
+  "modelSkins": [
+    {
+      "skinAsset": "lev.bdu_woodland",
+      "displayName": "bdu_woodland"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "internalName": "lev.vkpo_emr_support",
+  "defense": "0.02",
+  "durability": 50000,
+  "armorTypes": {
+    "chest": {
+      "displayName": "Куртка «ВКПО» (поддержка)"
+    }
+  },
+  "modelSkins": [
+    {
+      "skinAsset": "lev.vkpo_emr",
+      "displayName": "vkpo_emr"
+    }
+  ]
+}

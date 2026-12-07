@@ -1,0 +1,16 @@
+{
+  "internalName": "lev.acu_ocp_support",
+  "defense": "0.02",
+  "durability": 50000,
+  "armorTypes": {
+    "chest": {
+      "displayName": "Куртка «OCP» (поддержка)"
+    }
+  },
+  "modelSkins": [
+    {
+      "skinAsset": "lev.acu_ocp",
+      "displayName": "acu_ocp"
+    }
+  ]
+}
