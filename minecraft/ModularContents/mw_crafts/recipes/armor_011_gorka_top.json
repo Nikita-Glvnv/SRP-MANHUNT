@@ -10,12 +10,27 @@
   "inputs": [
     {
       "item": "thermalfoundation:material",
+      "count": 14,
+      "meta": 167
+    },
+    {
+      "item": "thermalfoundation:material",
       "count": 7,
       "meta": 166
     },
     {
       "item": "minecraft:leather",
       "count": 2,
+      "meta": 0
+    },
+    {
+      "item": "thermalfoundation:material",
+      "count": 5,
+      "meta": 352
+    },
+    {
+      "item": "srparasites:ada_longarms_drop",
+      "count": 4,
       "meta": 0
     }
   ]

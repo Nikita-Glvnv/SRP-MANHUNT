@@ -10,7 +10,7 @@
   "inputs": [
     {
       "item": "thermalfoundation:material",
-      "count": 7,
+      "count": 12,
       "meta": 167
     },
     {
@@ -22,6 +22,16 @@
       "item": "thermalfoundation:material",
       "count": 5,
       "meta": 328
+    },
+    {
+      "item": "thermalfoundation:material",
+      "count": 4,
+      "meta": 352
+    },
+    {
+      "item": "srparasites:ada_longarms_drop",
+      "count": 3,
+      "meta": 0
     }
   ]
 }
