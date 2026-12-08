@@ -1,0 +1,27 @@
+{
+  "id": "craft_lev.mw_duffle_bag",
+  "category": "Equipment - Backpacks",
+  "craftingTime": 400,
+  "output": {
+    "item": "modularwarfare:lev.mw_duffle_bag",
+    "count": 1,
+    "meta": 0
+  },
+  "inputs": [
+    {
+      "item": "minecraft:leather",
+      "count": 8,
+      "meta": 0
+    },
+    {
+      "item": "thermalfoundation:material",
+      "count": 4,
+      "meta": 129
+    },
+    {
+      "item": "thermalfoundation:material",
+      "count": 2,
+      "meta": 352
+    }
+  ]
+}
