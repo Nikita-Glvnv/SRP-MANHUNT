@@ -22,6 +22,11 @@
       "item": "minecraft:leather",
       "count": 4,
       "meta": 0
+    },
+    {
+      "item": "srpcalamity:tiercore_pur",
+      "count": 1,
+      "meta": 0
     }
   ]
 }

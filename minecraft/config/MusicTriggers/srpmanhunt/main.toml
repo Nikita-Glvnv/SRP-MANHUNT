@@ -3,7 +3,7 @@
 
 # Patched mod: all due mob triggers share one scan. Exact IDs use =, prefixes use *, exclusions use !.
 [triggers]
-	[triggers.command]
+	[[triggers.command]]
 		max_tracks = "0"
 		persistence = "40"
 		fade_in = "50"
@@ -223,9 +223,10 @@
 		identifier = "parasitemidnight"
 
 	[triggers.pvp]
-		priority = "12"
-		fade_in = "5"
-		fade_out = "5"
+		priority = "40"
+		persistence = "240"
+		fade_in = "8"
+		fade_out = "24"
 		identifier = "pvp"
 
 	[[triggers.time]]
@@ -304,6 +305,11 @@
 
 	[triggers.menu]
 
+	# Use ambient fallback only when no contextual cue matches.
+	[triggers.generic]
+		fade_in = "20"
+		fade_out = "20"
+
 	[triggers.universal]
 		fade_out = "0"
 		persistence = "0"
@@ -314,6 +320,10 @@
 		fade_in = "0"
 
 [songs]
+	[songs.generic1]
+		volume = "0.65"
+		triggers = [ "generic" ]
+
 	[songs.parasite_overlay]
 		volume = "1"
 		triggers = [ "command-parasite_overlay" ]

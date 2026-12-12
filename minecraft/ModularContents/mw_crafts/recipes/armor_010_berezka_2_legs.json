@@ -10,7 +10,7 @@
   "inputs": [
     {
       "item": "thermalfoundation:material",
-      "count": 8,
+      "count": 10,
       "meta": 167
     },
     {
@@ -25,12 +25,12 @@
     },
     {
       "item": "thermalfoundation:material",
-      "count": 2,
+      "count": 3,
       "meta": 352
     },
     {
-      "item": "srparasites:ada_longarms_drop",
-      "count": 1,
+      "item": "srpcalamity:tiercore_pur",
+      "count": 2,
       "meta": 0
     }
   ]

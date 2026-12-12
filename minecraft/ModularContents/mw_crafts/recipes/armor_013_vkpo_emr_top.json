@@ -17,6 +17,11 @@
       "item": "minecraft:leather",
       "count": 2,
       "meta": 0
+    },
+    {
+      "item": "srparasites:ada_longarms_drop",
+      "count": 2,
+      "meta": 0
     }
   ]
 }
